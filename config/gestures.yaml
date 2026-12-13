@@ -1,0 +1,95 @@
+# Gesture parameters of the Go HRI robot avatar.
+#
+# All angles are in DEGREES, all times in SECONDS from the moment the command
+# arrives. Every gesture must be back in the neutral pose before duration_s;
+# the node refuses to start otherwise.
+#
+# Change only values in this file (never in the code). After the calibration
+# session with Dogan, raise `version`, set `frozen: true` and do not change the
+# file again during the main study (proposal §5.2: animation files, durations
+# and mappings are frozen before the main study).
+
+version: "0.1-draft"
+frozen: false
+
+rate_hz: 60              # /joint_states publish rate (spec: >= 50 Hz)
+duration_s: 2.0          # feedback window, including the return to neutral
+interrupt_blend_s: 0.15  # blend time when a newer command replaces a running one
+
+# Screen side of the Go board as the participant sees it: left | right.
+# The RViz camera looks at the robot's face, so the screen's left side is the
+# robot's own RIGHT side. Values marked "toward_board: true" are turned
+# automatically in the right direction.
+board_side: left
+
+# Idle behaviour: completely still (decided with Dogan). No blinking or breathing.
+
+# Neutral pose (held between commands, during NEUTRAL and in the neutral group).
+neutral:
+  neck_yaw: 0
+  neck_pitch: 0
+  head_roll: 0
+  eyes_yaw: 0
+  r_shoulder_pitch: 0
+  r_shoulder_roll: 0
+  r_elbow: -80          # forearm resting forward
+  r_wrist_roll: 90      # palm down
+  r_wrist_pitch: 0
+  r_index: 14           # relaxed fingers
+  r_fingers: 14
+  r_thumb: 6
+
+# Gesture = list of components that are added on top of the neutral pose.
+#   pose:        move joints to `targets`, smoothly (minimum-jerk) during `in`,
+#                hold, and return to neutral during `out`.
+#   oscillation: `joint` swings with peak `amplitude_deg` for `cycles` cycles
+#                between `start` and `end`.
+#                one_sided: 0 -> +amp -> 0 per cycle (nod: positive pitch = head down)
+#                two_sided: 0 -> +amp -> -amp -> 0 per cycle (shake), smooth start/end
+gestures:
+
+  STRONG:        # brief nod + OK hand sign (OK sign held ~1.0 s)
+    - type: pose               # raise the right hand next to the head
+      in: [0.00, 0.45]
+      out: [1.45, 1.95]
+      targets:
+        r_shoulder_pitch: -30
+        r_shoulder_roll: -8
+        r_elbow: -140
+        r_wrist_roll: 10       # thumb side toward the camera, so the ring is visible
+        r_wrist_pitch: -10
+    - type: pose               # thumb and index finger form the ring
+      in: [0.20, 0.50]
+      out: [1.50, 1.80]
+      targets:
+        r_index: 66
+        r_thumb: 57
+        r_fingers: 3           # middle/ring/pinky extended
+    - type: oscillation        # nod
+      joint: neck_pitch
+      amplitude_deg: 13
+      cycles: 2
+      start: 0.05
+      end: 1.05
+      shape: one_sided
+
+  INTERMEDIATE:  # slight head tilt + gaze toward the board
+    - type: pose
+      in: [0.00, 0.50]
+      out: [1.40, 1.95]
+      targets:
+        head_roll: 11          # positive = top of the head moves to the robot's right (screen left)
+        neck_yaw: {deg: 18, toward_board: true}
+        eyes_yaw: {deg: 15, toward_board: true}
+        neck_pitch: 15         # positive = head down, toward the board
+
+  WEAK:          # small horizontal head shake, then back to neutral
+    - type: oscillation
+      joint: neck_yaw
+      amplitude_deg: 11
+      cycles: 2
+      start: 0.10
+      end: 1.30
+      shape: two_sided
+
+  NEUTRAL: []    # hold the neutral pose for duration_s: no movement at all

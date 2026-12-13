@@ -1,0 +1,682 @@
+<?xml version="1.0"?>
+<!-- Go HRI avatar: simple geometric robot (head, neck, right arm, hand).
+     Generated; all shapes are URDF primitives, no external assets (no licence needed).
+     x = forward (toward the camera), y = robot left, z = up. -->
+<robot name="go_hri_avatar">
+  <link name="base_link">
+    <visual>
+      <origin xyz="0 0 0.19" rpy="0 0 0"/>
+      <geometry><box size="0.24 0.36 0.38"/></geometry>
+      <material name="body_01"><color rgba="0.93 0.94 0.96 1"/></material>
+    </visual>
+  </link>
+  <link name="chest_badge">
+    <visual>
+      <origin xyz="0.126 0 0.27" rpy="0 1.5708 0"/>
+      <geometry><cylinder radius="0.045" length="0.016"/></geometry>
+      <material name="accent_02"><color rgba="0.98 0.62 0.25 1"/></material>
+    </visual>
+  </link>
+  <joint name="chest_badge_fixed" type="fixed">
+    <parent link="base_link"/>
+    <child link="chest_badge"/>
+    <origin xyz="0 0 0" rpy="0 0 0"/>
+  </joint>
+  <link name="r_shoulder_cap">
+    <visual>
+      <origin xyz="0 -0.19 0.36" rpy="1.5708 0 0"/>
+      <geometry><cylinder radius="0.05" length="0.04"/></geometry>
+      <material name="joint_03"><color rgba="0.55 0.60 0.68 1"/></material>
+    </visual>
+  </link>
+  <joint name="r_shoulder_cap_fixed" type="fixed">
+    <parent link="base_link"/>
+    <child link="r_shoulder_cap"/>
+    <origin xyz="0 0 0" rpy="0 0 0"/>
+  </joint>
+  <link name="l_shoulder_cap">
+    <visual>
+      <origin xyz="0 0.19 0.36" rpy="1.5708 0 0"/>
+      <geometry><cylinder radius="0.05" length="0.04"/></geometry>
+      <material name="joint_04"><color rgba="0.55 0.60 0.68 1"/></material>
+    </visual>
+  </link>
+  <joint name="l_shoulder_cap_fixed" type="fixed">
+    <parent link="base_link"/>
+    <child link="l_shoulder_cap"/>
+    <origin xyz="0 0 0" rpy="0 0 0"/>
+  </joint>
+  <joint name="neck_yaw" type="revolute">
+    <parent link="base_link"/>
+    <child link="neck_link"/>
+    <origin xyz="0 0 0.38" rpy="0 0 0"/>
+    <axis xyz="0 0 1"/>
+    <limit lower="-1.0" upper="1.0" effort="10" velocity="10"/>
+  </joint>
+  <link name="neck_link">
+    <visual>
+      <origin xyz="0 0 0.03" rpy="0 0 0"/>
+      <geometry><cylinder radius="0.035" length="0.06"/></geometry>
+      <material name="joint_05"><color rgba="0.55 0.60 0.68 1"/></material>
+    </visual>
+  </link>
+  <joint name="neck_pitch" type="revolute">
+    <parent link="neck_link"/>
+    <child link="neck_pitch_link"/>
+    <origin xyz="0 0 0.06" rpy="0 0 0"/>
+    <axis xyz="0 1 0"/>
+    <limit lower="-0.6" upper="0.6" effort="10" velocity="10"/>
+  </joint>
+  <link name="neck_pitch_link">
+  </link>
+  <joint name="head_roll" type="revolute">
+    <parent link="neck_pitch_link"/>
+    <child link="head_link"/>
+    <origin xyz="0 0 0" rpy="0 0 0"/>
+    <axis xyz="1 0 0"/>
+    <limit lower="-0.5" upper="0.5" effort="10" velocity="10"/>
+  </joint>
+  <link name="head_link">
+    <visual>
+      <origin xyz="0 0 0.12" rpy="0 0 0"/>
+      <geometry><box size="0.22 0.28 0.22"/></geometry>
+      <material name="body_06"><color rgba="0.93 0.94 0.96 1"/></material>
+    </visual>
+  </link>
+  <link name="face_screen">
+    <visual>
+      <origin xyz="0.111 0 0.12" rpy="0 0 0"/>
+      <geometry><box size="0.006 0.24 0.17"/></geometry>
+      <material name="face_07"><color rgba="0.16 0.20 0.27 1"/></material>
+    </visual>
+  </link>
+  <joint name="face_screen_fixed" type="fixed">
+    <parent link="head_link"/>
+    <child link="face_screen"/>
+    <origin xyz="0 0 0" rpy="0 0 0"/>
+  </joint>
+  <link name="mouth">
+    <visual>
+      <origin xyz="0.115 0 0.065" rpy="0 0 0"/>
+      <geometry><box size="0.004 0.07 0.012"/></geometry>
+      <material name="accent_08"><color rgba="0.98 0.62 0.25 1"/></material>
+    </visual>
+  </link>
+  <joint name="mouth_fixed" type="fixed">
+    <parent link="head_link"/>
+    <child link="mouth"/>
+    <origin xyz="0 0 0" rpy="0 0 0"/>
+  </joint>
+  <link name="l_ear">
+    <visual>
+      <origin xyz="0 0.15 0.12" rpy="1.5708 0 0"/>
+      <geometry><cylinder radius="0.045" length="0.03"/></geometry>
+      <material name="accent_09"><color rgba="0.98 0.62 0.25 1"/></material>
+    </visual>
+  </link>
+  <joint name="l_ear_fixed" type="fixed">
+    <parent link="head_link"/>
+    <child link="l_ear"/>
+    <origin xyz="0 0 0" rpy="0 0 0"/>
+  </joint>
+  <link name="r_ear">
+    <visual>
+      <origin xyz="0 -0.15 0.12" rpy="1.5708 0 0"/>
+      <geometry><cylinder radius="0.045" length="0.03"/></geometry>
+      <material name="accent_10"><color rgba="0.98 0.62 0.25 1"/></material>
+    </visual>
+  </link>
+  <joint name="r_ear_fixed" type="fixed">
+    <parent link="head_link"/>
+    <child link="r_ear"/>
+    <origin xyz="0 0 0" rpy="0 0 0"/>
+  </joint>
+  <link name="antenna">
+    <visual>
+      <origin xyz="0 0 0.26" rpy="0 0 0"/>
+      <geometry><cylinder radius="0.008" length="0.06"/></geometry>
+      <material name="joint_11"><color rgba="0.55 0.60 0.68 1"/></material>
+    </visual>
+  </link>
+  <joint name="antenna_fixed" type="fixed">
+    <parent link="head_link"/>
+    <child link="antenna"/>
+    <origin xyz="0 0 0" rpy="0 0 0"/>
+  </joint>
+  <link name="antenna_ball">
+    <visual>
+      <origin xyz="0 0 0.3" rpy="0 0 0"/>
+      <geometry><sphere radius="0.02"/></geometry>
+      <material name="accent_12"><color rgba="0.98 0.62 0.25 1"/></material>
+    </visual>
+  </link>
+  <joint name="antenna_ball_fixed" type="fixed">
+    <parent link="head_link"/>
+    <child link="antenna_ball"/>
+    <origin xyz="0 0 0" rpy="0 0 0"/>
+  </joint>
+  <joint name="eyes_yaw" type="revolute">
+    <parent link="head_link"/>
+    <child link="r_eye"/>
+    <origin xyz="0.1 -0.058 0.14" rpy="0 0 0"/>
+    <axis xyz="0 0 1"/>
+    <limit lower="-0.6" upper="0.6" effort="10" velocity="10"/>
+  </joint>
+  <link name="r_eye">
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry><sphere radius="0.036"/></geometry>
+      <material name="eye_13"><color rgba="1 1 1 1"/></material>
+    </visual>
+  </link>
+  <link name="r_pupil">
+    <visual>
+      <origin xyz="0.026 0 0" rpy="0 0 0"/>
+      <geometry><sphere radius="0.015"/></geometry>
+      <material name="pupil_14"><color rgba="0.08 0.09 0.12 1"/></material>
+    </visual>
+  </link>
+  <joint name="r_pupil_fixed" type="fixed">
+    <parent link="r_eye"/>
+    <child link="r_pupil"/>
+    <origin xyz="0 0 0" rpy="0 0 0"/>
+  </joint>
+  <joint name="l_eye_yaw" type="revolute">
+    <parent link="head_link"/>
+    <child link="l_eye"/>
+    <origin xyz="0.1 0.058 0.14" rpy="0 0 0"/>
+    <axis xyz="0 0 1"/>
+    <limit lower="-0.6" upper="0.6" effort="10" velocity="10"/>
+    <mimic joint="eyes_yaw" multiplier="1.0" offset="0"/>
+  </joint>
+  <link name="l_eye">
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry><sphere radius="0.036"/></geometry>
+      <material name="eye_15"><color rgba="1 1 1 1"/></material>
+    </visual>
+  </link>
+  <link name="l_pupil">
+    <visual>
+      <origin xyz="0.026 0 0" rpy="0 0 0"/>
+      <geometry><sphere radius="0.015"/></geometry>
+      <material name="pupil_16"><color rgba="0.08 0.09 0.12 1"/></material>
+    </visual>
+  </link>
+  <joint name="l_pupil_fixed" type="fixed">
+    <parent link="l_eye"/>
+    <child link="l_pupil"/>
+    <origin xyz="0 0 0" rpy="0 0 0"/>
+  </joint>
+  <joint name="r_shoulder_pitch" type="revolute">
+    <parent link="base_link"/>
+    <child link="r_shoulder_link"/>
+    <origin xyz="0 -0.235 0.36" rpy="0 0 0"/>
+    <axis xyz="0 1 0"/>
+    <limit lower="-3.1" upper="1.0" effort="10" velocity="10"/>
+  </joint>
+  <link name="r_shoulder_link">
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry><sphere radius="0.045"/></geometry>
+      <material name="joint_17"><color rgba="0.55 0.60 0.68 1"/></material>
+    </visual>
+  </link>
+  <joint name="r_shoulder_roll" type="revolute">
+    <parent link="r_shoulder_link"/>
+    <child link="r_upper_arm"/>
+    <origin xyz="0 0 0" rpy="0 0 0"/>
+    <axis xyz="1 0 0"/>
+    <limit lower="-1.5" upper="0.3" effort="10" velocity="10"/>
+  </joint>
+  <link name="r_upper_arm">
+    <visual>
+      <origin xyz="0 0 -0.1" rpy="0 0 0"/>
+      <geometry><cylinder radius="0.035" length="0.2"/></geometry>
+      <material name="body_18"><color rgba="0.93 0.94 0.96 1"/></material>
+    </visual>
+  </link>
+  <joint name="r_elbow" type="revolute">
+    <parent link="r_upper_arm"/>
+    <child link="r_forearm"/>
+    <origin xyz="0 0 -0.2" rpy="0 0 0"/>
+    <axis xyz="0 1 0"/>
+    <limit lower="-2.7" upper="0.0" effort="10" velocity="10"/>
+  </joint>
+  <link name="r_forearm">
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry><sphere radius="0.038"/></geometry>
+      <material name="joint_19"><color rgba="0.55 0.60 0.68 1"/></material>
+    </visual>
+  </link>
+  <link name="r_forearm_shell">
+    <visual>
+      <origin xyz="0 0 -0.095" rpy="0 0 0"/>
+      <geometry><cylinder radius="0.032" length="0.17"/></geometry>
+      <material name="body_20"><color rgba="0.93 0.94 0.96 1"/></material>
+    </visual>
+  </link>
+  <joint name="r_forearm_shell_fixed" type="fixed">
+    <parent link="r_forearm"/>
+    <child link="r_forearm_shell"/>
+    <origin xyz="0 0 0" rpy="0 0 0"/>
+  </joint>
+  <joint name="r_wrist_roll" type="revolute">
+    <parent link="r_forearm"/>
+    <child link="r_wrist_link"/>
+    <origin xyz="0 0 -0.18" rpy="0 0 0"/>
+    <axis xyz="0 0 1"/>
+    <limit lower="-3.2" upper="3.2" effort="10" velocity="10"/>
+  </joint>
+  <link name="r_wrist_link">
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry><sphere radius="0.026"/></geometry>
+      <material name="joint_21"><color rgba="0.55 0.60 0.68 1"/></material>
+    </visual>
+  </link>
+  <joint name="r_wrist_pitch" type="revolute">
+    <parent link="r_wrist_link"/>
+    <child link="r_hand"/>
+    <origin xyz="0 0 0" rpy="0 0 0"/>
+    <axis xyz="1 0 0"/>
+    <limit lower="-1.0" upper="1.0" effort="10" velocity="10"/>
+  </joint>
+  <link name="r_hand">
+    <visual>
+      <origin xyz="0 0 -0.0648" rpy="0 0 0"/>
+      <geometry><box size="0.1053 0.0351 0.108"/></geometry>
+      <material name="hand_22"><color rgba="0.85 0.87 0.91 1"/></material>
+    </visual>
+  </link>
+  <joint name="r_index" type="revolute">
+    <parent link="r_hand"/>
+    <child link="r_index_prox"/>
+    <origin xyz="0.0378 0 -0.1188" rpy="0 0 0"/>
+    <axis xyz="1 0 0"/>
+    <limit lower="-0.2" upper="1.8" effort="10" velocity="10"/>
+  </joint>
+  <link name="r_index_prox">
+    <visual>
+      <origin xyz="0 0 -0.0243" rpy="0 0 0"/>
+      <geometry><box size="0.0216 0.0243 0.0486"/></geometry>
+      <material name="hand_23"><color rgba="0.85 0.87 0.91 1"/></material>
+    </visual>
+  </link>
+  <joint name="r_index_distal" type="revolute">
+    <parent link="r_index_prox"/>
+    <child link="r_index_dist"/>
+    <origin xyz="0 0 -0.0486" rpy="0 0 0"/>
+    <axis xyz="1 0 0"/>
+    <limit lower="-0.2" upper="1.8" effort="10" velocity="10"/>
+    <mimic joint="r_index" multiplier="1.0" offset="0"/>
+  </joint>
+  <link name="r_index_dist">
+    <visual>
+      <origin xyz="0 0 -0.0203" rpy="0 0 0"/>
+      <geometry><box size="0.0203 0.0216 0.0405"/></geometry>
+      <material name="hand_24"><color rgba="0.85 0.87 0.91 1"/></material>
+    </visual>
+    <visual>
+      <origin xyz="0 0 -0.0405" rpy="0 0 0"/>
+      <geometry><sphere radius="0.0108"/></geometry>
+      <material name="hand_25"><color rgba="0.85 0.87 0.91 1"/></material>
+    </visual>
+  </link>
+  <joint name="r_fingers" type="revolute">
+    <parent link="r_hand"/>
+    <child link="r_middle_prox"/>
+    <origin xyz="0.0128 0 -0.1188" rpy="0 0 0"/>
+    <axis xyz="1 0 0"/>
+    <limit lower="-0.2" upper="1.8" effort="10" velocity="10"/>
+  </joint>
+  <link name="r_middle_prox">
+    <visual>
+      <origin xyz="0 0 -0.027" rpy="0 0 0"/>
+      <geometry><box size="0.0216 0.0243 0.054"/></geometry>
+      <material name="hand_26"><color rgba="0.85 0.87 0.91 1"/></material>
+    </visual>
+  </link>
+  <joint name="r_middle_distal" type="revolute">
+    <parent link="r_middle_prox"/>
+    <child link="r_middle_dist"/>
+    <origin xyz="0 0 -0.054" rpy="0 0 0"/>
+    <axis xyz="1 0 0"/>
+    <limit lower="-0.2" upper="1.8" effort="10" velocity="10"/>
+    <mimic joint="r_fingers" multiplier="1.0" offset="0"/>
+  </joint>
+  <link name="r_middle_dist">
+    <visual>
+      <origin xyz="0 0 -0.0216" rpy="0 0 0"/>
+      <geometry><box size="0.0203 0.0216 0.0432"/></geometry>
+      <material name="hand_27"><color rgba="0.85 0.87 0.91 1"/></material>
+    </visual>
+    <visual>
+      <origin xyz="0 0 -0.0432" rpy="0 0 0"/>
+      <geometry><sphere radius="0.0108"/></geometry>
+      <material name="hand_28"><color rgba="0.85 0.87 0.91 1"/></material>
+    </visual>
+  </link>
+  <joint name="r_ring" type="revolute">
+    <parent link="r_hand"/>
+    <child link="r_ring_prox"/>
+    <origin xyz="-0.0128 0 -0.1188" rpy="0 0 0"/>
+    <axis xyz="1 0 0"/>
+    <limit lower="-0.2" upper="1.8" effort="10" velocity="10"/>
+    <mimic joint="r_fingers" multiplier="1.0" offset="0"/>
+  </joint>
+  <link name="r_ring_prox">
+    <visual>
+      <origin xyz="0 0 -0.025" rpy="0 0 0"/>
+      <geometry><box size="0.0216 0.0243 0.05"/></geometry>
+      <material name="hand_29"><color rgba="0.85 0.87 0.91 1"/></material>
+    </visual>
+  </link>
+  <joint name="r_ring_distal" type="revolute">
+    <parent link="r_ring_prox"/>
+    <child link="r_ring_dist"/>
+    <origin xyz="0 0 -0.05" rpy="0 0 0"/>
+    <axis xyz="1 0 0"/>
+    <limit lower="-0.2" upper="1.8" effort="10" velocity="10"/>
+    <mimic joint="r_fingers" multiplier="1.0" offset="0"/>
+  </joint>
+  <link name="r_ring_dist">
+    <visual>
+      <origin xyz="0 0 -0.0203" rpy="0 0 0"/>
+      <geometry><box size="0.0203 0.0216 0.0405"/></geometry>
+      <material name="hand_30"><color rgba="0.85 0.87 0.91 1"/></material>
+    </visual>
+    <visual>
+      <origin xyz="0 0 -0.0405" rpy="0 0 0"/>
+      <geometry><sphere radius="0.0108"/></geometry>
+      <material name="hand_31"><color rgba="0.85 0.87 0.91 1"/></material>
+    </visual>
+  </link>
+  <joint name="r_pinky" type="revolute">
+    <parent link="r_hand"/>
+    <child link="r_pinky_prox"/>
+    <origin xyz="-0.0378 0 -0.1188" rpy="0 0 0"/>
+    <axis xyz="1 0 0"/>
+    <limit lower="-0.2" upper="1.8" effort="10" velocity="10"/>
+    <mimic joint="r_fingers" multiplier="1.0" offset="0"/>
+  </joint>
+  <link name="r_pinky_prox">
+    <visual>
+      <origin xyz="0 0 -0.0203" rpy="0 0 0"/>
+      <geometry><box size="0.0216 0.0243 0.0405"/></geometry>
+      <material name="hand_32"><color rgba="0.85 0.87 0.91 1"/></material>
+    </visual>
+  </link>
+  <joint name="r_pinky_distal" type="revolute">
+    <parent link="r_pinky_prox"/>
+    <child link="r_pinky_dist"/>
+    <origin xyz="0 0 -0.0405" rpy="0 0 0"/>
+    <axis xyz="1 0 0"/>
+    <limit lower="-0.2" upper="1.8" effort="10" velocity="10"/>
+    <mimic joint="r_fingers" multiplier="1.0" offset="0"/>
+  </joint>
+  <link name="r_pinky_dist">
+    <visual>
+      <origin xyz="0 0 -0.0169" rpy="0 0 0"/>
+      <geometry><box size="0.0203 0.0216 0.0338"/></geometry>
+      <material name="hand_33"><color rgba="0.85 0.87 0.91 1"/></material>
+    </visual>
+    <visual>
+      <origin xyz="0 0 -0.0338" rpy="0 0 0"/>
+      <geometry><sphere radius="0.0108"/></geometry>
+      <material name="hand_34"><color rgba="0.85 0.87 0.91 1"/></material>
+    </visual>
+  </link>
+  <joint name="r_thumb" type="revolute">
+    <parent link="r_hand"/>
+    <child link="r_thumb_prox"/>
+    <origin xyz="0.0486 0.0108 -0.0378" rpy="0.486 -0.3435 -0.9126"/>
+    <axis xyz="-0.3792 0.5253 -0.7618"/>
+    <limit lower="-0.3" upper="1.8" effort="10" velocity="10"/>
+  </joint>
+  <link name="r_thumb_prox">
+    <visual>
+      <origin xyz="0 0 -0.023" rpy="0 0 0"/>
+      <geometry><box size="0.0243 0.0243 0.0459"/></geometry>
+      <material name="hand_35"><color rgba="0.85 0.87 0.91 1"/></material>
+    </visual>
+  </link>
+  <joint name="r_thumb_distal" type="revolute">
+    <parent link="r_thumb_prox"/>
+    <child link="r_thumb_dist"/>
+    <origin xyz="0 0 -0.0459" rpy="0 0 0"/>
+    <axis xyz="-0.3792 0.5253 -0.7618"/>
+    <limit lower="-0.3" upper="1.8" effort="10" velocity="10"/>
+    <mimic joint="r_thumb" multiplier="1.0" offset="0"/>
+  </joint>
+  <link name="r_thumb_dist">
+    <visual>
+      <origin xyz="0 0 -0.0189" rpy="0 0 0"/>
+      <geometry><box size="0.0216 0.0216 0.0378"/></geometry>
+      <material name="hand_36"><color rgba="0.85 0.87 0.91 1"/></material>
+    </visual>
+    <visual>
+      <origin xyz="0 0 -0.0378" rpy="0 0 0"/>
+      <geometry><sphere radius="0.0108"/></geometry>
+      <material name="hand_37"><color rgba="0.85 0.87 0.91 1"/></material>
+    </visual>
+  </link>
+  <joint name="l_shoulder_pitch_fixed" type="fixed">
+    <parent link="base_link"/>
+    <child link="l_shoulder_link"/>
+    <origin xyz="0 0.235 0.36" rpy="0 0 0"/>
+  </joint>
+  <link name="l_shoulder_link">
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry><sphere radius="0.045"/></geometry>
+      <material name="joint_38"><color rgba="0.55 0.60 0.68 1"/></material>
+    </visual>
+  </link>
+  <joint name="l_shoulder_roll_fixed" type="fixed">
+    <parent link="l_shoulder_link"/>
+    <child link="l_upper_arm"/>
+    <origin xyz="0 0 0" rpy="0 0 0"/>
+  </joint>
+  <link name="l_upper_arm">
+    <visual>
+      <origin xyz="0 0 -0.1" rpy="0 0 0"/>
+      <geometry><cylinder radius="0.035" length="0.2"/></geometry>
+      <material name="body_39"><color rgba="0.93 0.94 0.96 1"/></material>
+    </visual>
+  </link>
+  <joint name="l_elbow_fixed" type="fixed">
+    <parent link="l_upper_arm"/>
+    <child link="l_forearm"/>
+    <origin xyz="0 0 -0.2" rpy="0 -1.3963 0"/>
+  </joint>
+  <link name="l_forearm">
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry><sphere radius="0.038"/></geometry>
+      <material name="joint_40"><color rgba="0.55 0.60 0.68 1"/></material>
+    </visual>
+  </link>
+  <link name="l_forearm_shell">
+    <visual>
+      <origin xyz="0 0 -0.095" rpy="0 0 0"/>
+      <geometry><cylinder radius="0.032" length="0.17"/></geometry>
+      <material name="body_41"><color rgba="0.93 0.94 0.96 1"/></material>
+    </visual>
+  </link>
+  <joint name="l_forearm_shell_fixed" type="fixed">
+    <parent link="l_forearm"/>
+    <child link="l_forearm_shell"/>
+    <origin xyz="0 0 0" rpy="0 0 0"/>
+  </joint>
+  <joint name="l_wrist_roll_fixed" type="fixed">
+    <parent link="l_forearm"/>
+    <child link="l_wrist_link"/>
+    <origin xyz="0 0 -0.18" rpy="0 0 -1.5708"/>
+  </joint>
+  <link name="l_wrist_link">
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry><sphere radius="0.026"/></geometry>
+      <material name="joint_42"><color rgba="0.55 0.60 0.68 1"/></material>
+    </visual>
+  </link>
+  <joint name="l_wrist_pitch_fixed" type="fixed">
+    <parent link="l_wrist_link"/>
+    <child link="l_hand"/>
+    <origin xyz="0 0 0" rpy="0 0 0"/>
+  </joint>
+  <link name="l_hand">
+    <visual>
+      <origin xyz="0 0 -0.0648" rpy="0 0 0"/>
+      <geometry><box size="0.1053 0.0351 0.108"/></geometry>
+      <material name="hand_43"><color rgba="0.85 0.87 0.91 1"/></material>
+    </visual>
+  </link>
+  <joint name="l_index_fixed" type="fixed">
+    <parent link="l_hand"/>
+    <child link="l_index_prox"/>
+    <origin xyz="0.0378 0 -0.1188" rpy="-0.2444 0 0"/>
+  </joint>
+  <link name="l_index_prox">
+    <visual>
+      <origin xyz="0 0 -0.0243" rpy="0 0 0"/>
+      <geometry><box size="0.0216 0.0243 0.0486"/></geometry>
+      <material name="hand_44"><color rgba="0.85 0.87 0.91 1"/></material>
+    </visual>
+  </link>
+  <joint name="l_index_distal_fixed" type="fixed">
+    <parent link="l_index_prox"/>
+    <child link="l_index_dist"/>
+    <origin xyz="0 0 -0.0486" rpy="-0.2444 0 0"/>
+  </joint>
+  <link name="l_index_dist">
+    <visual>
+      <origin xyz="0 0 -0.0203" rpy="0 0 0"/>
+      <geometry><box size="0.0203 0.0216 0.0405"/></geometry>
+      <material name="hand_45"><color rgba="0.85 0.87 0.91 1"/></material>
+    </visual>
+    <visual>
+      <origin xyz="0 0 -0.0405" rpy="0 0 0"/>
+      <geometry><sphere radius="0.0108"/></geometry>
+      <material name="hand_46"><color rgba="0.85 0.87 0.91 1"/></material>
+    </visual>
+  </link>
+  <joint name="l_fingers_fixed" type="fixed">
+    <parent link="l_hand"/>
+    <child link="l_middle_prox"/>
+    <origin xyz="0.0128 0 -0.1188" rpy="-0.2444 0 0"/>
+  </joint>
+  <link name="l_middle_prox">
+    <visual>
+      <origin xyz="0 0 -0.027" rpy="0 0 0"/>
+      <geometry><box size="0.0216 0.0243 0.054"/></geometry>
+      <material name="hand_47"><color rgba="0.85 0.87 0.91 1"/></material>
+    </visual>
+  </link>
+  <joint name="l_middle_distal_fixed" type="fixed">
+    <parent link="l_middle_prox"/>
+    <child link="l_middle_dist"/>
+    <origin xyz="0 0 -0.054" rpy="-0.2444 0 0"/>
+  </joint>
+  <link name="l_middle_dist">
+    <visual>
+      <origin xyz="0 0 -0.0216" rpy="0 0 0"/>
+      <geometry><box size="0.0203 0.0216 0.0432"/></geometry>
+      <material name="hand_48"><color rgba="0.85 0.87 0.91 1"/></material>
+    </visual>
+    <visual>
+      <origin xyz="0 0 -0.0432" rpy="0 0 0"/>
+      <geometry><sphere radius="0.0108"/></geometry>
+      <material name="hand_49"><color rgba="0.85 0.87 0.91 1"/></material>
+    </visual>
+  </link>
+  <joint name="l_ring_fixed" type="fixed">
+    <parent link="l_hand"/>
+    <child link="l_ring_prox"/>
+    <origin xyz="-0.0128 0 -0.1188" rpy="-0.2444 0 0"/>
+  </joint>
+  <link name="l_ring_prox">
+    <visual>
+      <origin xyz="0 0 -0.025" rpy="0 0 0"/>
+      <geometry><box size="0.0216 0.0243 0.05"/></geometry>
+      <material name="hand_50"><color rgba="0.85 0.87 0.91 1"/></material>
+    </visual>
+  </link>
+  <joint name="l_ring_distal_fixed" type="fixed">
+    <parent link="l_ring_prox"/>
+    <child link="l_ring_dist"/>
+    <origin xyz="0 0 -0.05" rpy="-0.2444 0 0"/>
+  </joint>
+  <link name="l_ring_dist">
+    <visual>
+      <origin xyz="0 0 -0.0203" rpy="0 0 0"/>
+      <geometry><box size="0.0203 0.0216 0.0405"/></geometry>
+      <material name="hand_51"><color rgba="0.85 0.87 0.91 1"/></material>
+    </visual>
+    <visual>
+      <origin xyz="0 0 -0.0405" rpy="0 0 0"/>
+      <geometry><sphere radius="0.0108"/></geometry>
+      <material name="hand_52"><color rgba="0.85 0.87 0.91 1"/></material>
+    </visual>
+  </link>
+  <joint name="l_pinky_fixed" type="fixed">
+    <parent link="l_hand"/>
+    <child link="l_pinky_prox"/>
+    <origin xyz="-0.0378 0 -0.1188" rpy="-0.2444 0 0"/>
+  </joint>
+  <link name="l_pinky_prox">
+    <visual>
+      <origin xyz="0 0 -0.0203" rpy="0 0 0"/>
+      <geometry><box size="0.0216 0.0243 0.0405"/></geometry>
+      <material name="hand_53"><color rgba="0.85 0.87 0.91 1"/></material>
+    </visual>
+  </link>
+  <joint name="l_pinky_distal_fixed" type="fixed">
+    <parent link="l_pinky_prox"/>
+    <child link="l_pinky_dist"/>
+    <origin xyz="0 0 -0.0405" rpy="-0.2444 0 0"/>
+  </joint>
+  <link name="l_pinky_dist">
+    <visual>
+      <origin xyz="0 0 -0.0169" rpy="0 0 0"/>
+      <geometry><box size="0.0203 0.0216 0.0338"/></geometry>
+      <material name="hand_54"><color rgba="0.85 0.87 0.91 1"/></material>
+    </visual>
+    <visual>
+      <origin xyz="0 0 -0.0338" rpy="0 0 0"/>
+      <geometry><sphere radius="0.0108"/></geometry>
+      <material name="hand_55"><color rgba="0.85 0.87 0.91 1"/></material>
+    </visual>
+  </link>
+  <joint name="l_thumb_fixed" type="fixed">
+    <parent link="l_hand"/>
+    <child link="l_thumb_prox"/>
+    <origin xyz="0.0486 -0.0108 -0.0378" rpy="-0.4605 -0.2582 0.9607"/>
+  </joint>
+  <link name="l_thumb_prox">
+    <visual>
+      <origin xyz="0 0 -0.023" rpy="0 0 0"/>
+      <geometry><box size="0.0243 0.0243 0.0459"/></geometry>
+      <material name="hand_56"><color rgba="0.85 0.87 0.91 1"/></material>
+    </visual>
+  </link>
+  <joint name="l_thumb_distal_fixed" type="fixed">
+    <parent link="l_thumb_prox"/>
+    <child link="l_thumb_dist"/>
+    <origin xyz="0 0 -0.0459" rpy="0.0419 0.0534 0.0809"/>
+  </joint>
+  <link name="l_thumb_dist">
+    <visual>
+      <origin xyz="0 0 -0.0189" rpy="0 0 0"/>
+      <geometry><box size="0.0216 0.0216 0.0378"/></geometry>
+      <material name="hand_57"><color rgba="0.85 0.87 0.91 1"/></material>
+    </visual>
+    <visual>
+      <origin xyz="0 0 -0.0378" rpy="0 0 0"/>
+      <geometry><sphere radius="0.0108"/></geometry>
+      <material name="hand_58"><color rgba="0.85 0.87 0.91 1"/></material>
+    </visual>
+  </link>
+</robot>
