@@ -68,21 +68,28 @@ changes after precomputing, the application refuses to start until
 
 ## 3. Run a session (Ubuntu with ROS 2)
 
+The study sessions were started with one script, which launches the robot
+(RViz and `gesture_node`) in the background, waits until the robot node is up, starts
+the board and stops the robot again when the board closes:
+
 ```bash
-source /opt/ros/jazzy/setup.bash
+./go_session.sh --participant P001 --condition reactive --order A --scale 0.8
 ```
 
-Terminal 1 (robot, see the root `README.md` for the build):
+`--scale 0.8` makes the board and the robot fit side by side. The script expects the
+robot package built in `~/ros2_ws` (`WS_DIR`) and sources ROS 2 from `/opt/ros/lyrical`
+(set `ROS_DISTRO_NAME=jazzy` for another distribution).
+
+Without the script, in two terminals:
 
 ```bash
+source /opt/ros/lyrical/setup.bash && source ~/ros2_ws/install/setup.bash
 ros2 launch go_hri_robot avatar.launch.py
 ```
 
-Terminal 2 (board, inside `go_hri_board/`; the study sessions used `--scale 0.8` so that the board and the
-robot fit side by side, with RViz placed on the right by the launch file):
-
 ```bash
-python3 main.py --participant P07 --condition reactive --order A --scale 0.8
+source /opt/ros/lyrical/setup.bash
+python3 main.py --participant P001 --condition reactive --order A --scale 0.8
 ```
 
 * `--condition reactive | neutral` and `--order A | B` come from the saved
@@ -171,4 +178,5 @@ config.py             protocol settings
 katago/analysis.cfg   KataGo settings for precompute.py
 sgf/                  main positions; sgf/practice/ practice positions
 analysis/analyze.py   statistical analysis of the study
+go_session.sh         starts robot + board for one session
 ```
