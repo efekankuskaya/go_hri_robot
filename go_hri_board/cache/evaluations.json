@@ -1,0 +1,4119 @@
+{
+ "engine": {
+  "katago_version": "KataGo v1.18.2",
+  "model_file": "model.bin.gz",
+  "model_sha256": "9d7a6afed8ff5b74894727e156f04f0cd36060a24824892008fbb6e0cba51f1d",
+  "config_file": "analysis.cfg",
+  "config_sha256": "ec216166843018e0e7501946fb87d647a7984689663dfcf4b2e604cba19c785a",
+  "visits": 500,
+  "rules": "japanese",
+  "komi": 6.5,
+  "created": "2026-12-15T02:00:45",
+  "updated": "2026-12-15T03:41:56"
+ },
+ "thresholds_at_creation": {
+  "strong_max_score_loss": 1.0,
+  "weak_min_score_loss": 3.0
+ },
+ "positions": {
+  "practice/practise_01.sgf": {
+   "board_size": 9,
+   "to_play": "B",
+   "best_move": "G3",
+   "root_score_lead_black": 19.781,
+   "root_winrate_black": 0.9994,
+   "engine_top_moves": [
+    "G3",
+    "E8",
+    "D8",
+    "G6",
+    "H5"
+   ],
+   "moves": {
+    "A9": {
+     "score_loss": 15.17,
+     "score_lead_black": 5.057
+    },
+    "B9": {
+     "score_loss": 9.149,
+     "score_lead_black": 11.078
+    },
+    "C9": {
+     "score_loss": 9.503,
+     "score_lead_black": 10.724
+    },
+    "D9": {
+     "score_loss": 9.136,
+     "score_lead_black": 11.091
+    },
+    "E9": {
+     "score_loss": 8.186,
+     "score_lead_black": 12.04
+    },
+    "F9": {
+     "score_loss": 9.526,
+     "score_lead_black": 10.701
+    },
+    "G9": {
+     "score_loss": 10.835,
+     "score_lead_black": 9.391
+    },
+    "H9": {
+     "score_loss": 11.306,
+     "score_lead_black": 8.921
+    },
+    "J9": {
+     "score_loss": 15.363,
+     "score_lead_black": 4.864
+    },
+    "A8": {
+     "score_loss": 9.103,
+     "score_lead_black": 11.124
+    },
+    "B8": {
+     "score_loss": 5.116,
+     "score_lead_black": 15.111
+    },
+    "C8": {
+     "score_loss": 5.366,
+     "score_lead_black": 14.86
+    },
+    "D8": {
+     "score_loss": 1.231,
+     "score_lead_black": 18.996
+    },
+    "E8": {
+     "score_loss": 0.943,
+     "score_lead_black": 19.284
+    },
+    "F8": {
+     "score_loss": 3.132,
+     "score_lead_black": 17.095
+    },
+    "G8": {
+     "score_loss": 4.56,
+     "score_lead_black": 15.667
+    },
+    "H8": {
+     "score_loss": 6.624,
+     "score_lead_black": 13.603
+    },
+    "J8": {
+     "score_loss": 11.753,
+     "score_lead_black": 8.474
+    },
+    "A7": {
+     "score_loss": 9.974,
+     "score_lead_black": 10.252
+    },
+    "B7": {
+     "score_loss": 5.376,
+     "score_lead_black": 14.851
+    },
+    "D7": {
+     "score_loss": 2.224,
+     "score_lead_black": 18.002
+    },
+    "E7": {
+     "score_loss": 3.477,
+     "score_lead_black": 16.75
+    },
+    "F7": {
+     "score_loss": 2.721,
+     "score_lead_black": 17.506
+    },
+    "G7": {
+     "score_loss": 3.228,
+     "score_lead_black": 16.999
+    },
+    "H7": {
+     "score_loss": 4.232,
+     "score_lead_black": 15.995
+    },
+    "J7": {
+     "score_loss": 11.275,
+     "score_lead_black": 8.951
+    },
+    "A6": {
+     "score_loss": 9.937,
+     "score_lead_black": 10.29
+    },
+    "B6": {
+     "score_loss": 4.311,
+     "score_lead_black": 15.916
+    },
+    "C6": {
+     "score_loss": 3.374,
+     "score_lead_black": 16.853
+    },
+    "D6": {
+     "score_loss": 7.305,
+     "score_lead_black": 12.922
+    },
+    "F6": {
+     "score_loss": 6.059,
+     "score_lead_black": 14.168
+    },
+    "G6": {
+     "score_loss": 1.9,
+     "score_lead_black": 18.327
+    },
+    "H6": {
+     "score_loss": 3.181,
+     "score_lead_black": 17.046
+    },
+    "J6": {
+     "score_loss": 9.959,
+     "score_lead_black": 10.268
+    },
+    "A5": {
+     "score_loss": 9.045,
+     "score_lead_black": 11.182
+    },
+    "B5": {
+     "score_loss": 5.018,
+     "score_lead_black": 15.209
+    },
+    "C5": {
+     "score_loss": 5.681,
+     "score_lead_black": 14.546
+    },
+    "G5": {
+     "score_loss": 4.228,
+     "score_lead_black": 15.998
+    },
+    "H5": {
+     "score_loss": 2.191,
+     "score_lead_black": 18.036
+    },
+    "J5": {
+     "score_loss": 11.293,
+     "score_lead_black": 8.934
+    },
+    "A4": {
+     "score_loss": 10.334,
+     "score_lead_black": 9.893
+    },
+    "B4": {
+     "score_loss": 6.78,
+     "score_lead_black": 13.447
+    },
+    "C4": {
+     "score_loss": 8.673,
+     "score_lead_black": 11.554
+    },
+    "D4": {
+     "score_loss": 8.883,
+     "score_lead_black": 11.344
+    },
+    "E4": {
+     "score_loss": 4.334,
+     "score_lead_black": 15.893
+    },
+    "F4": {
+     "score_loss": 7.227,
+     "score_lead_black": 13.0
+    },
+    "G4": {
+     "score_loss": 3.826,
+     "score_lead_black": 16.401
+    },
+    "J4": {
+     "score_loss": 11.223,
+     "score_lead_black": 9.004
+    },
+    "A3": {
+     "score_loss": 11.35,
+     "score_lead_black": 8.876
+    },
+    "B3": {
+     "score_loss": 10.116,
+     "score_lead_black": 10.111
+    },
+    "D3": {
+     "score_loss": 6.448,
+     "score_lead_black": 13.779
+    },
+    "E3": {
+     "score_loss": 4.073,
+     "score_lead_black": 16.154
+    },
+    "F3": {
+     "score_loss": 3.244,
+     "score_lead_black": 16.983
+    },
+    "G3": {
+     "score_loss": 0.0,
+     "score_lead_black": 20.227
+    },
+    "H3": {
+     "score_loss": 7.166,
+     "score_lead_black": 13.061
+    },
+    "J3": {
+     "score_loss": 11.406,
+     "score_lead_black": 8.821
+    },
+    "A2": {
+     "score_loss": 13.043,
+     "score_lead_black": 7.184
+    },
+    "B2": {
+     "score_loss": 11.141,
+     "score_lead_black": 9.086
+    },
+    "C2": {
+     "score_loss": 8.827,
+     "score_lead_black": 11.4
+    },
+    "D2": {
+     "score_loss": 5.789,
+     "score_lead_black": 14.438
+    },
+    "E2": {
+     "score_loss": 4.513,
+     "score_lead_black": 15.714
+    },
+    "F2": {
+     "score_loss": 2.799,
+     "score_lead_black": 17.428
+    },
+    "G2": {
+     "score_loss": 4.047,
+     "score_lead_black": 16.18
+    },
+    "H2": {
+     "score_loss": 5.4,
+     "score_lead_black": 14.826
+    },
+    "J2": {
+     "score_loss": 10.044,
+     "score_lead_black": 10.183
+    },
+    "A1": {
+     "score_loss": 15.854,
+     "score_lead_black": 4.372
+    },
+    "B1": {
+     "score_loss": 13.367,
+     "score_lead_black": 6.86
+    },
+    "C1": {
+     "score_loss": 11.83,
+     "score_lead_black": 8.397
+    },
+    "D1": {
+     "score_loss": 10.101,
+     "score_lead_black": 10.126
+    },
+    "E1": {
+     "score_loss": 8.919,
+     "score_lead_black": 11.307
+    },
+    "F1": {
+     "score_loss": 9.126,
+     "score_lead_black": 11.101
+    },
+    "G1": {
+     "score_loss": 10.488,
+     "score_lead_black": 9.739
+    },
+    "H1": {
+     "score_loss": 10.521,
+     "score_lead_black": 9.706
+    },
+    "J1": {
+     "score_loss": 15.378,
+     "score_lead_black": 4.848
+    }
+   },
+   "sgf_sha256": "406f2e39f7863aa3e9c1448f3374647f0241985a51235537bd35f093e9ff5122"
+  },
+  "practice/practise_02.sgf": {
+   "board_size": 9,
+   "to_play": "B",
+   "best_move": "E8",
+   "root_score_lead_black": -18.557,
+   "root_winrate_black": 0.0007,
+   "engine_top_moves": [
+    "E8",
+    "E4",
+    "B5",
+    "C5",
+    "E3"
+   ],
+   "moves": {
+    "A9": {
+     "score_loss": 14.925,
+     "score_lead_black": -32.885
+    },
+    "B9": {
+     "score_loss": 11.11,
+     "score_lead_black": -29.071
+    },
+    "C9": {
+     "score_loss": 9.629,
+     "score_lead_black": -27.589
+    },
+    "D9": {
+     "score_loss": 8.776,
+     "score_lead_black": -26.736
+    },
+    "E9": {
+     "score_loss": 8.168,
+     "score_lead_black": -26.129
+    },
+    "F9": {
+     "score_loss": 8.271,
+     "score_lead_black": -26.232
+    },
+    "G9": {
+     "score_loss": 10.138,
+     "score_lead_black": -28.098
+    },
+    "H9": {
+     "score_loss": 9.795,
+     "score_lead_black": -27.755
+    },
+    "J9": {
+     "score_loss": 15.061,
+     "score_lead_black": -33.022
+    },
+    "A8": {
+     "score_loss": 10.827,
+     "score_lead_black": -28.787
+    },
+    "B8": {
+     "score_loss": 7.429,
+     "score_lead_black": -25.389
+    },
+    "C8": {
+     "score_loss": 7.564,
+     "score_lead_black": -25.524
+    },
+    "D8": {
+     "score_loss": 4.859,
+     "score_lead_black": -22.819
+    },
+    "E8": {
+     "score_loss": 0.0,
+     "score_lead_black": -17.96
+    },
+    "F8": {
+     "score_loss": 2.66,
+     "score_lead_black": -20.62
+    },
+    "G8": {
+     "score_loss": 3.591,
+     "score_lead_black": -21.552
+    },
+    "H8": {
+     "score_loss": 6.603,
+     "score_lead_black": -24.564
+    },
+    "J8": {
+     "score_loss": 9.984,
+     "score_lead_black": -27.945
+    },
+    "A7": {
+     "score_loss": 9.892,
+     "score_lead_black": -27.853
+    },
+    "B7": {
+     "score_loss": 8.214,
+     "score_lead_black": -26.174
+    },
+    "D7": {
+     "score_loss": 4.909,
+     "score_lead_black": -22.87
+    },
+    "E7": {
+     "score_loss": 4.836,
+     "score_lead_black": -22.796
+    },
+    "F7": {
+     "score_loss": 2.59,
+     "score_lead_black": -20.551
+    },
+    "G7": {
+     "score_loss": 2.457,
+     "score_lead_black": -20.418
+    },
+    "H7": {
+     "score_loss": 4.435,
+     "score_lead_black": -22.396
+    },
+    "J7": {
+     "score_loss": 9.692,
+     "score_lead_black": -27.652
+    },
+    "A6": {
+     "score_loss": 8.045,
+     "score_lead_black": -26.005
+    },
+    "B6": {
+     "score_loss": 3.552,
+     "score_lead_black": -21.513
+    },
+    "C6": {
+     "score_loss": 5.081,
+     "score_lead_black": -23.041
+    },
+    "D6": {
+     "score_loss": 4.185,
+     "score_lead_black": -22.146
+    },
+    "F6": {
+     "score_loss": 6.529,
+     "score_lead_black": -24.489
+    },
+    "G6": {
+     "score_loss": 1.95,
+     "score_lead_black": -19.911
+    },
+    "H6": {
+     "score_loss": 3.573,
+     "score_lead_black": -21.533
+    },
+    "J6": {
+     "score_loss": 8.924,
+     "score_lead_black": -26.884
+    },
+    "A5": {
+     "score_loss": 6.971,
+     "score_lead_black": -24.932
+    },
+    "B5": {
+     "score_loss": 2.072,
+     "score_lead_black": -20.032
+    },
+    "C5": {
+     "score_loss": 0.987,
+     "score_lead_black": -18.947
+    },
+    "G5": {
+     "score_loss": 3.544,
+     "score_lead_black": -21.504
+    },
+    "H5": {
+     "score_loss": 2.611,
+     "score_lead_black": -20.571
+    },
+    "J5": {
+     "score_loss": 9.31,
+     "score_lead_black": -27.27
+    },
+    "A4": {
+     "score_loss": 8.028,
+     "score_lead_black": -25.988
+    },
+    "B4": {
+     "score_loss": 1.881,
+     "score_lead_black": -19.841
+    },
+    "C4": {
+     "score_loss": 4.193,
+     "score_lead_black": -22.153
+    },
+    "D4": {
+     "score_loss": 3.978,
+     "score_lead_black": -21.939
+    },
+    "E4": {
+     "score_loss": 0.0,
+     "score_lead_black": -19.176
+    },
+    "F4": {
+     "score_loss": 7.312,
+     "score_lead_black": -25.272
+    },
+    "G4": {
+     "score_loss": 2.007,
+     "score_lead_black": -19.968
+    },
+    "H4": {
+     "score_loss": 4.075,
+     "score_lead_black": -22.035
+    },
+    "J4": {
+     "score_loss": 9.132,
+     "score_lead_black": -27.093
+    },
+    "A3": {
+     "score_loss": 9.131,
+     "score_lead_black": -27.091
+    },
+    "B3": {
+     "score_loss": 6.655,
+     "score_lead_black": -24.616
+    },
+    "D3": {
+     "score_loss": 6.745,
+     "score_lead_black": -24.706
+    },
+    "E3": {
+     "score_loss": 2.56,
+     "score_lead_black": -20.521
+    },
+    "F3": {
+     "score_loss": 3.163,
+     "score_lead_black": -21.123
+    },
+    "H3": {
+     "score_loss": 3.443,
+     "score_lead_black": -21.403
+    },
+    "J3": {
+     "score_loss": 9.772,
+     "score_lead_black": -27.732
+    },
+    "A2": {
+     "score_loss": 10.672,
+     "score_lead_black": -28.633
+    },
+    "B2": {
+     "score_loss": 8.328,
+     "score_lead_black": -26.288
+    },
+    "C2": {
+     "score_loss": 9.288,
+     "score_lead_black": -27.248
+    },
+    "D2": {
+     "score_loss": 4.717,
+     "score_lead_black": -22.677
+    },
+    "E2": {
+     "score_loss": 2.518,
+     "score_lead_black": -20.479
+    },
+    "F2": {
+     "score_loss": 3.973,
+     "score_lead_black": -21.933
+    },
+    "G2": {
+     "score_loss": 3.329,
+     "score_lead_black": -21.29
+    },
+    "H2": {
+     "score_loss": 6.29,
+     "score_lead_black": -24.251
+    },
+    "J2": {
+     "score_loss": 9.079,
+     "score_lead_black": -27.039
+    },
+    "A1": {
+     "score_loss": 15.256,
+     "score_lead_black": -33.217
+    },
+    "B1": {
+     "score_loss": 11.121,
+     "score_lead_black": -29.082
+    },
+    "C1": {
+     "score_loss": 10.257,
+     "score_lead_black": -28.218
+    },
+    "D1": {
+     "score_loss": 11.094,
+     "score_lead_black": -29.054
+    },
+    "E1": {
+     "score_loss": 8.999,
+     "score_lead_black": -26.959
+    },
+    "F1": {
+     "score_loss": 9.669,
+     "score_lead_black": -27.629
+    },
+    "G1": {
+     "score_loss": 9.869,
+     "score_lead_black": -27.829
+    },
+    "H1": {
+     "score_loss": 9.403,
+     "score_lead_black": -27.363
+    },
+    "J1": {
+     "score_loss": 14.981,
+     "score_lead_black": -32.941
+    }
+   },
+   "sgf_sha256": "e099d28b0de360dd83a11df0d79cb2e05fc527e4e987285e5eecc95e3dc81e04"
+  },
+  "problem_01.sgf": {
+   "board_size": 9,
+   "to_play": "B",
+   "best_move": "F2",
+   "root_score_lead_black": 13.732,
+   "root_winrate_black": 0.9541,
+   "engine_top_moves": [
+    "F2",
+    "G3",
+    "E1",
+    "G4",
+    "F3"
+   ],
+   "moves": {
+    "A9": {
+     "score_loss": 24.049,
+     "score_lead_black": -10.059
+    },
+    "B9": {
+     "score_loss": 24.018,
+     "score_lead_black": -10.028
+    },
+    "C9": {
+     "score_loss": 23.997,
+     "score_lead_black": -10.008
+    },
+    "D9": {
+     "score_loss": 23.992,
+     "score_lead_black": -10.003
+    },
+    "G9": {
+     "score_loss": 24.127,
+     "score_lead_black": -10.137
+    },
+    "H9": {
+     "score_loss": 24.216,
+     "score_lead_black": -10.226
+    },
+    "J9": {
+     "score_loss": 24.197,
+     "score_lead_black": -10.208
+    },
+    "A8": {
+     "score_loss": 24.006,
+     "score_lead_black": -10.016
+    },
+    "B8": {
+     "score_loss": 23.905,
+     "score_lead_black": -9.915
+    },
+    "C8": {
+     "score_loss": 23.97,
+     "score_lead_black": -9.98
+    },
+    "D8": {
+     "score_loss": 23.962,
+     "score_lead_black": -9.973
+    },
+    "G8": {
+     "score_loss": 24.095,
+     "score_lead_black": -10.106
+    },
+    "H8": {
+     "score_loss": 24.186,
+     "score_lead_black": -10.196
+    },
+    "J8": {
+     "score_loss": 24.228,
+     "score_lead_black": -10.238
+    },
+    "A7": {
+     "score_loss": 23.986,
+     "score_lead_black": -9.996
+    },
+    "B7": {
+     "score_loss": 23.884,
+     "score_lead_black": -9.894
+    },
+    "C7": {
+     "score_loss": 23.921,
+     "score_lead_black": -9.932
+    },
+    "D7": {
+     "score_loss": 23.918,
+     "score_lead_black": -9.928
+    },
+    "H7": {
+     "score_loss": 24.159,
+     "score_lead_black": -10.169
+    },
+    "J7": {
+     "score_loss": 24.281,
+     "score_lead_black": -10.292
+    },
+    "A6": {
+     "score_loss": 24.109,
+     "score_lead_black": -10.119
+    },
+    "B6": {
+     "score_loss": 23.838,
+     "score_lead_black": -9.848
+    },
+    "C6": {
+     "score_loss": 23.98,
+     "score_lead_black": -9.99
+    },
+    "E6": {
+     "score_loss": 23.979,
+     "score_lead_black": -9.989
+    },
+    "H6": {
+     "score_loss": 24.075,
+     "score_lead_black": -10.085
+    },
+    "J6": {
+     "score_loss": 24.689,
+     "score_lead_black": -10.699
+    },
+    "A5": {
+     "score_loss": 23.913,
+     "score_lead_black": -9.923
+    },
+    "B5": {
+     "score_loss": 24.0,
+     "score_lead_black": -10.011
+    },
+    "C5": {
+     "score_loss": 23.753,
+     "score_lead_black": -9.763
+    },
+    "D5": {
+     "score_loss": 23.957,
+     "score_lead_black": -9.967
+    },
+    "H5": {
+     "score_loss": 22.517,
+     "score_lead_black": -8.527
+    },
+    "J5": {
+     "score_loss": 24.425,
+     "score_lead_black": -10.435
+    },
+    "A4": {
+     "score_loss": 23.979,
+     "score_lead_black": -9.989
+    },
+    "B4": {
+     "score_loss": 23.966,
+     "score_lead_black": -9.976
+    },
+    "E4": {
+     "score_loss": 22.038,
+     "score_lead_black": -8.048
+    },
+    "G4": {
+     "score_loss": 17.948,
+     "score_lead_black": -3.958
+    },
+    "H4": {
+     "score_loss": 22.669,
+     "score_lead_black": -8.679
+    },
+    "J4": {
+     "score_loss": 24.367,
+     "score_lead_black": -10.378
+    },
+    "A3": {
+     "score_loss": 24.004,
+     "score_lead_black": -10.014
+    },
+    "D3": {
+     "score_loss": 21.324,
+     "score_lead_black": -7.334
+    },
+    "F3": {
+     "score_loss": 21.282,
+     "score_lead_black": -7.292
+    },
+    "G3": {
+     "score_loss": 18.739,
+     "score_lead_black": -4.749
+    },
+    "H3": {
+     "score_loss": 22.049,
+     "score_lead_black": -8.059
+    },
+    "J3": {
+     "score_loss": 23.679,
+     "score_lead_black": -9.689
+    },
+    "A2": {
+     "score_loss": 24.586,
+     "score_lead_black": -10.596
+    },
+    "E2": {
+     "score_loss": 22.687,
+     "score_lead_black": -8.697
+    },
+    "F2": {
+     "score_loss": 0.0,
+     "score_lead_black": 13.99
+    },
+    "G2": {
+     "score_loss": 22.057,
+     "score_lead_black": -8.067
+    },
+    "H2": {
+     "score_loss": 22.59,
+     "score_lead_black": -8.6
+    },
+    "J2": {
+     "score_loss": 22.736,
+     "score_lead_black": -8.746
+    },
+    "A1": {
+     "score_loss": 23.407,
+     "score_lead_black": -9.417
+    },
+    "B1": {
+     "score_loss": 22.26,
+     "score_lead_black": -8.27
+    },
+    "D1": {
+     "score_loss": 22.142,
+     "score_lead_black": -8.153
+    },
+    "E1": {
+     "score_loss": 19.227,
+     "score_lead_black": -5.238
+    },
+    "F1": {
+     "score_loss": 22.477,
+     "score_lead_black": -8.487
+    },
+    "G1": {
+     "score_loss": 22.631,
+     "score_lead_black": -8.641
+    },
+    "H1": {
+     "score_loss": 22.685,
+     "score_lead_black": -8.695
+    },
+    "J1": {
+     "score_loss": 24.324,
+     "score_lead_black": -10.335
+    }
+   },
+   "sgf_sha256": "532936fbfbd34204ca3f10f9ef2319785fdb7f16fb22e8e09af0ca0803653d33"
+  },
+  "problem_02.sgf": {
+   "board_size": 9,
+   "to_play": "B",
+   "best_move": "A5",
+   "root_score_lead_black": -3.794,
+   "root_winrate_black": 0.0012,
+   "engine_top_moves": [
+    "A5",
+    "E7",
+    "H6",
+    "H7",
+    "A6"
+   ],
+   "moves": {
+    "A9": {
+     "score_loss": 4.904,
+     "score_lead_black": -8.447
+    },
+    "B9": {
+     "score_loss": 3.447,
+     "score_lead_black": -6.99
+    },
+    "C9": {
+     "score_loss": 4.706,
+     "score_lead_black": -8.249
+    },
+    "D9": {
+     "score_loss": 5.299,
+     "score_lead_black": -8.842
+    },
+    "E9": {
+     "score_loss": 5.329,
+     "score_lead_black": -8.872
+    },
+    "F9": {
+     "score_loss": 5.377,
+     "score_lead_black": -8.92
+    },
+    "G9": {
+     "score_loss": 5.415,
+     "score_lead_black": -8.958
+    },
+    "H9": {
+     "score_loss": 5.432,
+     "score_lead_black": -8.975
+    },
+    "J9": {
+     "score_loss": 5.414,
+     "score_lead_black": -8.957
+    },
+    "A8": {
+     "score_loss": 3.378,
+     "score_lead_black": -6.921
+    },
+    "B8": {
+     "score_loss": 3.143,
+     "score_lead_black": -6.686
+    },
+    "E8": {
+     "score_loss": 1.649,
+     "score_lead_black": -5.192
+    },
+    "G8": {
+     "score_loss": 5.37,
+     "score_lead_black": -8.913
+    },
+    "H8": {
+     "score_loss": 5.307,
+     "score_lead_black": -8.85
+    },
+    "J8": {
+     "score_loss": 5.417,
+     "score_lead_black": -8.96
+    },
+    "A7": {
+     "score_loss": 1.503,
+     "score_lead_black": -5.046
+    },
+    "E7": {
+     "score_loss": 1.682,
+     "score_lead_black": -5.225
+    },
+    "H7": {
+     "score_loss": 0.932,
+     "score_lead_black": -4.475
+    },
+    "J7": {
+     "score_loss": 4.557,
+     "score_lead_black": -8.1
+    },
+    "A6": {
+     "score_loss": 1.387,
+     "score_lead_black": -4.93
+    },
+    "H6": {
+     "score_loss": 0.089,
+     "score_lead_black": -3.632
+    },
+    "A5": {
+     "score_loss": 0.0,
+     "score_lead_black": -3.543
+    },
+    "B5": {
+     "score_loss": 5.431,
+     "score_lead_black": -8.974
+    },
+    "E5": {
+     "score_loss": 5.353,
+     "score_lead_black": -8.896
+    },
+    "J5": {
+     "score_loss": 2.519,
+     "score_lead_black": -6.062
+    },
+    "A4": {
+     "score_loss": 5.587,
+     "score_lead_black": -9.13
+    },
+    "D4": {
+     "score_loss": 5.337,
+     "score_lead_black": -8.88
+    },
+    "F4": {
+     "score_loss": 5.344,
+     "score_lead_black": -8.887
+    },
+    "G4": {
+     "score_loss": 5.368,
+     "score_lead_black": -8.911
+    },
+    "J4": {
+     "score_loss": 3.194,
+     "score_lead_black": -6.737
+    },
+    "A3": {
+     "score_loss": 3.194,
+     "score_lead_black": -6.737
+    },
+    "D3": {
+     "score_loss": 5.325,
+     "score_lead_black": -8.868
+    },
+    "E3": {
+     "score_loss": 5.348,
+     "score_lead_black": -8.891
+    },
+    "F3": {
+     "score_loss": 5.28,
+     "score_lead_black": -8.823
+    },
+    "H3": {
+     "score_loss": 5.29,
+     "score_lead_black": -8.833
+    },
+    "J3": {
+     "score_loss": 4.582,
+     "score_lead_black": -8.125
+    },
+    "A2": {
+     "score_loss": 3.261,
+     "score_lead_black": -6.804
+    },
+    "D2": {
+     "score_loss": 5.366,
+     "score_lead_black": -8.909
+    },
+    "F2": {
+     "score_loss": 5.369,
+     "score_lead_black": -8.912
+    },
+    "G2": {
+     "score_loss": 5.237,
+     "score_lead_black": -8.78
+    },
+    "H2": {
+     "score_loss": 5.285,
+     "score_lead_black": -8.828
+    },
+    "J2": {
+     "score_loss": 5.243,
+     "score_lead_black": -8.786
+    },
+    "A1": {
+     "score_loss": 4.923,
+     "score_lead_black": -8.466
+    },
+    "B1": {
+     "score_loss": 4.98,
+     "score_lead_black": -8.523
+    },
+    "C1": {
+     "score_loss": 5.212,
+     "score_lead_black": -8.755
+    },
+    "D1": {
+     "score_loss": 5.394,
+     "score_lead_black": -8.937
+    },
+    "E1": {
+     "score_loss": 5.301,
+     "score_lead_black": -8.844
+    },
+    "F1": {
+     "score_loss": 5.328,
+     "score_lead_black": -8.871
+    },
+    "G1": {
+     "score_loss": 5.336,
+     "score_lead_black": -8.879
+    },
+    "H1": {
+     "score_loss": 5.267,
+     "score_lead_black": -8.81
+    },
+    "J1": {
+     "score_loss": 5.368,
+     "score_lead_black": -8.911
+    }
+   },
+   "sgf_sha256": "0a82407bbcdafd4cd75d04051a12e909249ae4929ac6ab9da1df7bc72429081e"
+  },
+  "problem_03.sgf": {
+   "board_size": 9,
+   "to_play": "B",
+   "best_move": "D6",
+   "root_score_lead_black": 8.692,
+   "root_winrate_black": 0.9967,
+   "engine_top_moves": [
+    "D6",
+    "E5",
+    "F6",
+    "C4",
+    "D3"
+   ],
+   "moves": {
+    "A9": {
+     "score_loss": 20.402,
+     "score_lead_black": -10.938
+    },
+    "B9": {
+     "score_loss": 14.558,
+     "score_lead_black": -5.095
+    },
+    "C9": {
+     "score_loss": 14.153,
+     "score_lead_black": -4.689
+    },
+    "D9": {
+     "score_loss": 13.292,
+     "score_lead_black": -3.828
+    },
+    "E9": {
+     "score_loss": 16.099,
+     "score_lead_black": -6.635
+    },
+    "F9": {
+     "score_loss": 16.155,
+     "score_lead_black": -6.692
+    },
+    "G9": {
+     "score_loss": 16.764,
+     "score_lead_black": -7.3
+    },
+    "H9": {
+     "score_loss": 14.734,
+     "score_lead_black": -5.271
+    },
+    "J9": {
+     "score_loss": 20.754,
+     "score_lead_black": -11.29
+    },
+    "A8": {
+     "score_loss": 14.694,
+     "score_lead_black": -5.231
+    },
+    "B8": {
+     "score_loss": 11.423,
+     "score_lead_black": -1.959
+    },
+    "C8": {
+     "score_loss": 8.387,
+     "score_lead_black": 1.077
+    },
+    "D8": {
+     "score_loss": 6.06,
+     "score_lead_black": 3.403
+    },
+    "E8": {
+     "score_loss": 6.832,
+     "score_lead_black": 2.632
+    },
+    "F8": {
+     "score_loss": 9.655,
+     "score_lead_black": -0.191
+    },
+    "G8": {
+     "score_loss": 10.614,
+     "score_lead_black": -1.15
+    },
+    "H8": {
+     "score_loss": 12.258,
+     "score_lead_black": -2.794
+    },
+    "J8": {
+     "score_loss": 15.665,
+     "score_lead_black": -6.201
+    },
+    "A7": {
+     "score_loss": 15.821,
+     "score_lead_black": -6.357
+    },
+    "B7": {
+     "score_loss": 6.27,
+     "score_lead_black": 3.194
+    },
+    "C7": {
+     "score_loss": 4.279,
+     "score_lead_black": 5.185
+    },
+    "D7": {
+     "score_loss": 4.796,
+     "score_lead_black": 4.668
+    },
+    "E7": {
+     "score_loss": 5.476,
+     "score_lead_black": 3.987
+    },
+    "F7": {
+     "score_loss": 5.885,
+     "score_lead_black": 3.579
+    },
+    "H7": {
+     "score_loss": 11.799,
+     "score_lead_black": -2.335
+    },
+    "J7": {
+     "score_loss": 17.049,
+     "score_lead_black": -7.585
+    },
+    "A6": {
+     "score_loss": 14.144,
+     "score_lead_black": -4.68
+    },
+    "B6": {
+     "score_loss": 4.479,
+     "score_lead_black": 4.985
+    },
+    "C6": {
+     "score_loss": 4.566,
+     "score_lead_black": 4.898
+    },
+    "D6": {
+     "score_loss": 0.0,
+     "score_lead_black": 9.464
+    },
+    "E6": {
+     "score_loss": 7.046,
+     "score_lead_black": 2.418
+    },
+    "F6": {
+     "score_loss": 1.602,
+     "score_lead_black": 7.862
+    },
+    "G6": {
+     "score_loss": 2.522,
+     "score_lead_black": 6.942
+    },
+    "H6": {
+     "score_loss": 11.121,
+     "score_lead_black": -1.657
+    },
+    "J6": {
+     "score_loss": 14.932,
+     "score_lead_black": -5.468
+    },
+    "A5": {
+     "score_loss": 13.549,
+     "score_lead_black": -4.086
+    },
+    "B5": {
+     "score_loss": 5.25,
+     "score_lead_black": 4.214
+    },
+    "E5": {
+     "score_loss": 0.932,
+     "score_lead_black": 8.532
+    },
+    "H5": {
+     "score_loss": 10.322,
+     "score_lead_black": -0.858
+    },
+    "J5": {
+     "score_loss": 15.242,
+     "score_lead_black": -5.778
+    },
+    "A4": {
+     "score_loss": 12.3,
+     "score_lead_black": -2.836
+    },
+    "B4": {
+     "score_loss": 8.204,
+     "score_lead_black": 1.26
+    },
+    "C4": {
+     "score_loss": 1.72,
+     "score_lead_black": 7.743
+    },
+    "E4": {
+     "score_loss": 5.007,
+     "score_lead_black": 4.457
+    },
+    "G4": {
+     "score_loss": 3.534,
+     "score_lead_black": 5.93
+    },
+    "H4": {
+     "score_loss": 10.559,
+     "score_lead_black": -1.095
+    },
+    "J4": {
+     "score_loss": 15.455,
+     "score_lead_black": -5.991
+    },
+    "A3": {
+     "score_loss": 13.086,
+     "score_lead_black": -3.622
+    },
+    "B3": {
+     "score_loss": 6.387,
+     "score_lead_black": 3.077
+    },
+    "D3": {
+     "score_loss": 4.801,
+     "score_lead_black": 4.663
+    },
+    "E3": {
+     "score_loss": 4.245,
+     "score_lead_black": 5.219
+    },
+    "F3": {
+     "score_loss": 3.72,
+     "score_lead_black": 5.744
+    },
+    "G3": {
+     "score_loss": 6.474,
+     "score_lead_black": 2.99
+    },
+    "H3": {
+     "score_loss": 12.395,
+     "score_lead_black": -2.931
+    },
+    "J3": {
+     "score_loss": 16.81,
+     "score_lead_black": -7.346
+    },
+    "A2": {
+     "score_loss": 15.459,
+     "score_lead_black": -5.995
+    },
+    "B2": {
+     "score_loss": 12.348,
+     "score_lead_black": -2.884
+    },
+    "C2": {
+     "score_loss": 9.73,
+     "score_lead_black": -0.266
+    },
+    "D2": {
+     "score_loss": 6.61,
+     "score_lead_black": 2.854
+    },
+    "E2": {
+     "score_loss": 6.608,
+     "score_lead_black": 2.856
+    },
+    "F2": {
+     "score_loss": 8.236,
+     "score_lead_black": 1.227
+    },
+    "G2": {
+     "score_loss": 11.565,
+     "score_lead_black": -2.101
+    },
+    "H2": {
+     "score_loss": 15.611,
+     "score_lead_black": -6.147
+    },
+    "J2": {
+     "score_loss": 16.987,
+     "score_lead_black": -7.523
+    },
+    "A1": {
+     "score_loss": 20.603,
+     "score_lead_black": -11.139
+    },
+    "B1": {
+     "score_loss": 14.414,
+     "score_lead_black": -4.95
+    },
+    "C1": {
+     "score_loss": 14.65,
+     "score_lead_black": -5.186
+    },
+    "D1": {
+     "score_loss": 14.043,
+     "score_lead_black": -4.579
+    },
+    "E1": {
+     "score_loss": 12.729,
+     "score_lead_black": -3.265
+    },
+    "F1": {
+     "score_loss": 13.466,
+     "score_lead_black": -4.002
+    },
+    "G1": {
+     "score_loss": 14.531,
+     "score_lead_black": -5.067
+    },
+    "H1": {
+     "score_loss": 14.864,
+     "score_lead_black": -5.4
+    },
+    "J1": {
+     "score_loss": 21.292,
+     "score_lead_black": -11.828
+    }
+   },
+   "sgf_sha256": "d5da098d05f07cdb52c54f3b02a92414be28205bbdf3127a3b9a0d83378e401b"
+  },
+  "problem_04.sgf": {
+   "board_size": 9,
+   "to_play": "B",
+   "best_move": "E5",
+   "root_score_lead_black": 0.816,
+   "root_winrate_black": 0.6856,
+   "engine_top_moves": [
+    "E5",
+    "G4"
+   ],
+   "moves": {
+    "A9": {
+     "score_loss": 28.812,
+     "score_lead_black": -27.865
+    },
+    "B9": {
+     "score_loss": 23.563,
+     "score_lead_black": -22.616
+    },
+    "C9": {
+     "score_loss": 22.812,
+     "score_lead_black": -21.865
+    },
+    "D9": {
+     "score_loss": 22.015,
+     "score_lead_black": -21.068
+    },
+    "E9": {
+     "score_loss": 21.814,
+     "score_lead_black": -20.867
+    },
+    "F9": {
+     "score_loss": 22.347,
+     "score_lead_black": -21.4
+    },
+    "G9": {
+     "score_loss": 23.522,
+     "score_lead_black": -22.575
+    },
+    "H9": {
+     "score_loss": 24.46,
+     "score_lead_black": -23.513
+    },
+    "J9": {
+     "score_loss": 28.751,
+     "score_lead_black": -27.804
+    },
+    "A8": {
+     "score_loss": 23.287,
+     "score_lead_black": -22.34
+    },
+    "B8": {
+     "score_loss": 17.938,
+     "score_lead_black": -16.991
+    },
+    "C8": {
+     "score_loss": 12.955,
+     "score_lead_black": -12.008
+    },
+    "D8": {
+     "score_loss": 14.821,
+     "score_lead_black": -13.874
+    },
+    "E8": {
+     "score_loss": 16.485,
+     "score_lead_black": -15.538
+    },
+    "F8": {
+     "score_loss": 17.872,
+     "score_lead_black": -16.925
+    },
+    "G8": {
+     "score_loss": 18.11,
+     "score_lead_black": -17.163
+    },
+    "H8": {
+     "score_loss": 19.943,
+     "score_lead_black": -18.996
+    },
+    "J8": {
+     "score_loss": 24.202,
+     "score_lead_black": -23.255
+    },
+    "A7": {
+     "score_loss": 22.135,
+     "score_lead_black": -21.188
+    },
+    "B7": {
+     "score_loss": 15.826,
+     "score_lead_black": -14.879
+    },
+    "C7": {
+     "score_loss": 7.739,
+     "score_lead_black": -6.792
+    },
+    "D7": {
+     "score_loss": 6.972,
+     "score_lead_black": -6.025
+    },
+    "E7": {
+     "score_loss": 13.504,
+     "score_lead_black": -12.557
+    },
+    "F7": {
+     "score_loss": 12.366,
+     "score_lead_black": -11.419
+    },
+    "G7": {
+     "score_loss": 14.185,
+     "score_lead_black": -13.238
+    },
+    "H7": {
+     "score_loss": 17.556,
+     "score_lead_black": -16.609
+    },
+    "J7": {
+     "score_loss": 23.415,
+     "score_lead_black": -22.468
+    },
+    "A6": {
+     "score_loss": 20.22,
+     "score_lead_black": -19.273
+    },
+    "B6": {
+     "score_loss": 9.357,
+     "score_lead_black": -8.41
+    },
+    "C6": {
+     "score_loss": 6.388,
+     "score_lead_black": -5.441
+    },
+    "E6": {
+     "score_loss": 19.646,
+     "score_lead_black": -18.699
+    },
+    "G6": {
+     "score_loss": 12.519,
+     "score_lead_black": -11.572
+    },
+    "H6": {
+     "score_loss": 16.197,
+     "score_lead_black": -15.25
+    },
+    "J6": {
+     "score_loss": 22.645,
+     "score_lead_black": -21.698
+    },
+    "A5": {
+     "score_loss": 17.491,
+     "score_lead_black": -16.544
+    },
+    "B5": {
+     "score_loss": 5.725,
+     "score_lead_black": -4.778
+    },
+    "E5": {
+     "score_loss": 0.0,
+     "score_lead_black": 0.947
+    },
+    "G5": {
+     "score_loss": 10.796,
+     "score_lead_black": -9.849
+    },
+    "H5": {
+     "score_loss": 15.634,
+     "score_lead_black": -14.687
+    },
+    "J5": {
+     "score_loss": 23.111,
+     "score_lead_black": -22.164
+    },
+    "A4": {
+     "score_loss": 17.977,
+     "score_lead_black": -17.03
+    },
+    "B4": {
+     "score_loss": 4.422,
+     "score_lead_black": -3.475
+    },
+    "G4": {
+     "score_loss": 6.726,
+     "score_lead_black": -5.779
+    },
+    "H4": {
+     "score_loss": 9.869,
+     "score_lead_black": -8.922
+    },
+    "J4": {
+     "score_loss": 23.718,
+     "score_lead_black": -22.771
+    },
+    "A3": {
+     "score_loss": 18.786,
+     "score_lead_black": -17.839
+    },
+    "B3": {
+     "score_loss": 12.549,
+     "score_lead_black": -11.602
+    },
+    "C3": {
+     "score_loss": 12.866,
+     "score_lead_black": -11.919
+    },
+    "D3": {
+     "score_loss": 3.969,
+     "score_lead_black": -3.022
+    },
+    "E3": {
+     "score_loss": 8.012,
+     "score_lead_black": -7.065
+    },
+    "F3": {
+     "score_loss": 11.706,
+     "score_lead_black": -10.759
+    },
+    "G3": {
+     "score_loss": 12.715,
+     "score_lead_black": -11.768
+    },
+    "H3": {
+     "score_loss": 17.996,
+     "score_lead_black": -17.049
+    },
+    "J3": {
+     "score_loss": 21.985,
+     "score_lead_black": -21.038
+    },
+    "A2": {
+     "score_loss": 19.096,
+     "score_lead_black": -18.149
+    },
+    "B2": {
+     "score_loss": 14.306,
+     "score_lead_black": -13.359
+    },
+    "C2": {
+     "score_loss": 11.666,
+     "score_lead_black": -10.719
+    },
+    "D2": {
+     "score_loss": 9.374,
+     "score_lead_black": -8.427
+    },
+    "E2": {
+     "score_loss": 9.774,
+     "score_lead_black": -8.827
+    },
+    "F2": {
+     "score_loss": 10.673,
+     "score_lead_black": -9.726
+    },
+    "G2": {
+     "score_loss": 14.252,
+     "score_lead_black": -13.305
+    },
+    "H2": {
+     "score_loss": 20.045,
+     "score_lead_black": -19.098
+    },
+    "J2": {
+     "score_loss": 24.275,
+     "score_lead_black": -23.328
+    },
+    "A1": {
+     "score_loss": 28.014,
+     "score_lead_black": -27.067
+    },
+    "B1": {
+     "score_loss": 21.683,
+     "score_lead_black": -20.736
+    },
+    "C1": {
+     "score_loss": 19.477,
+     "score_lead_black": -18.53
+    },
+    "D1": {
+     "score_loss": 18.45,
+     "score_lead_black": -17.503
+    },
+    "E1": {
+     "score_loss": 19.298,
+     "score_lead_black": -18.351
+    },
+    "F1": {
+     "score_loss": 20.449,
+     "score_lead_black": -19.502
+    },
+    "G1": {
+     "score_loss": 22.374,
+     "score_lead_black": -21.427
+    },
+    "H1": {
+     "score_loss": 23.695,
+     "score_lead_black": -22.748
+    },
+    "J1": {
+     "score_loss": 29.271,
+     "score_lead_black": -28.324
+    }
+   },
+   "sgf_sha256": "e4bcf65c5091acdc0161c89e9d8eb596e013883484cd9b5e1e61009fd93e8427"
+  },
+  "problem_05.sgf": {
+   "board_size": 9,
+   "to_play": "W",
+   "best_move": "F8",
+   "root_score_lead_black": 0.645,
+   "root_winrate_black": 0.5642,
+   "engine_top_moves": [
+    "F8",
+    "C6",
+    "E3",
+    "E8",
+    "H5"
+   ],
+   "moves": {
+    "A9": {
+     "score_loss": 17.519,
+     "score_lead_black": 19.027
+    },
+    "B9": {
+     "score_loss": 11.404,
+     "score_lead_black": 12.912
+    },
+    "C9": {
+     "score_loss": 11.475,
+     "score_lead_black": 12.982
+    },
+    "D9": {
+     "score_loss": 10.86,
+     "score_lead_black": 12.368
+    },
+    "E9": {
+     "score_loss": 9.746,
+     "score_lead_black": 11.254
+    },
+    "F9": {
+     "score_loss": 9.915,
+     "score_lead_black": 11.423
+    },
+    "G9": {
+     "score_loss": 11.583,
+     "score_lead_black": 13.091
+    },
+    "H9": {
+     "score_loss": 8.476,
+     "score_lead_black": 9.983
+    },
+    "J9": {
+     "score_loss": 18.524,
+     "score_lead_black": 20.032
+    },
+    "A8": {
+     "score_loss": 10.788,
+     "score_lead_black": 12.296
+    },
+    "B8": {
+     "score_loss": 9.857,
+     "score_lead_black": 11.365
+    },
+    "C8": {
+     "score_loss": 7.132,
+     "score_lead_black": 8.64
+    },
+    "D8": {
+     "score_loss": 5.444,
+     "score_lead_black": 6.952
+    },
+    "E8": {
+     "score_loss": 0.0,
+     "score_lead_black": 0.203
+    },
+    "F8": {
+     "score_loss": 0.0,
+     "score_lead_black": 1.508
+    },
+    "G8": {
+     "score_loss": 1.344,
+     "score_lead_black": 2.851
+    },
+    "H8": {
+     "score_loss": 6.102,
+     "score_lead_black": 7.61
+    },
+    "J8": {
+     "score_loss": 7.802,
+     "score_lead_black": 9.31
+    },
+    "A7": {
+     "score_loss": 9.567,
+     "score_lead_black": 11.074
+    },
+    "B7": {
+     "score_loss": 6.355,
+     "score_lead_black": 7.863
+    },
+    "C7": {
+     "score_loss": 8.171,
+     "score_lead_black": 9.679
+    },
+    "D7": {
+     "score_loss": 5.947,
+     "score_lead_black": 7.455
+    },
+    "E7": {
+     "score_loss": 0.046,
+     "score_lead_black": 1.554
+    },
+    "F7": {
+     "score_loss": 0.0,
+     "score_lead_black": 0.13
+    },
+    "G7": {
+     "score_loss": 7.339,
+     "score_lead_black": 8.847
+    },
+    "H7": {
+     "score_loss": 5.789,
+     "score_lead_black": 7.297
+    },
+    "J7": {
+     "score_loss": 12.964,
+     "score_lead_black": 14.472
+    },
+    "A6": {
+     "score_loss": 10.075,
+     "score_lead_black": 11.583
+    },
+    "B6": {
+     "score_loss": 2.702,
+     "score_lead_black": 4.209
+    },
+    "C6": {
+     "score_loss": 0.0,
+     "score_lead_black": 0.48
+    },
+    "H6": {
+     "score_loss": 4.817,
+     "score_lead_black": 6.325
+    },
+    "J6": {
+     "score_loss": 10.034,
+     "score_lead_black": 11.542
+    },
+    "A5": {
+     "score_loss": 11.307,
+     "score_lead_black": 12.815
+    },
+    "B5": {
+     "score_loss": 1.743,
+     "score_lead_black": 3.251
+    },
+    "C5": {
+     "score_loss": 3.348,
+     "score_lead_black": 4.856
+    },
+    "E5": {
+     "score_loss": 6.153,
+     "score_lead_black": 7.661
+    },
+    "H5": {
+     "score_loss": 0.0,
+     "score_lead_black": 0.438
+    },
+    "J5": {
+     "score_loss": 11.896,
+     "score_lead_black": 13.404
+    },
+    "A4": {
+     "score_loss": 11.467,
+     "score_lead_black": 12.975
+    },
+    "B4": {
+     "score_loss": 5.425,
+     "score_lead_black": 6.932
+    },
+    "C4": {
+     "score_loss": 7.072,
+     "score_lead_black": 8.58
+    },
+    "E4": {
+     "score_loss": 9.718,
+     "score_lead_black": 11.226
+    },
+    "G4": {
+     "score_loss": 13.211,
+     "score_lead_black": 14.719
+    },
+    "H4": {
+     "score_loss": 5.533,
+     "score_lead_black": 7.041
+    },
+    "J4": {
+     "score_loss": 9.558,
+     "score_lead_black": 11.066
+    },
+    "A3": {
+     "score_loss": 9.818,
+     "score_lead_black": 11.326
+    },
+    "B3": {
+     "score_loss": 6.098,
+     "score_lead_black": 7.606
+    },
+    "C3": {
+     "score_loss": 3.59,
+     "score_lead_black": 5.098
+    },
+    "D3": {
+     "score_loss": 4.433,
+     "score_lead_black": 5.941
+    },
+    "E3": {
+     "score_loss": 0.048,
+     "score_lead_black": 1.556
+    },
+    "F3": {
+     "score_loss": 3.035,
+     "score_lead_black": 4.543
+    },
+    "G3": {
+     "score_loss": 3.493,
+     "score_lead_black": 5.0
+    },
+    "H3": {
+     "score_loss": 5.639,
+     "score_lead_black": 7.147
+    },
+    "J3": {
+     "score_loss": 12.506,
+     "score_lead_black": 14.013
+    },
+    "A2": {
+     "score_loss": 9.276,
+     "score_lead_black": 10.783
+    },
+    "B2": {
+     "score_loss": 5.847,
+     "score_lead_black": 7.355
+    },
+    "C2": {
+     "score_loss": 4.285,
+     "score_lead_black": 5.793
+    },
+    "D2": {
+     "score_loss": 2.784,
+     "score_lead_black": 4.292
+    },
+    "E2": {
+     "score_loss": 0.99,
+     "score_lead_black": 2.498
+    },
+    "F2": {
+     "score_loss": 6.088,
+     "score_lead_black": 7.596
+    },
+    "G2": {
+     "score_loss": 5.876,
+     "score_lead_black": 7.384
+    },
+    "H2": {
+     "score_loss": 7.303,
+     "score_lead_black": 8.81
+    },
+    "J2": {
+     "score_loss": 13.345,
+     "score_lead_black": 14.852
+    },
+    "A1": {
+     "score_loss": 17.974,
+     "score_lead_black": 19.482
+    },
+    "B1": {
+     "score_loss": 10.93,
+     "score_lead_black": 12.438
+    },
+    "C1": {
+     "score_loss": 13.017,
+     "score_lead_black": 14.524
+    },
+    "D1": {
+     "score_loss": 12.531,
+     "score_lead_black": 14.039
+    },
+    "E1": {
+     "score_loss": 10.449,
+     "score_lead_black": 11.957
+    },
+    "F1": {
+     "score_loss": 12.065,
+     "score_lead_black": 13.572
+    },
+    "G1": {
+     "score_loss": 11.996,
+     "score_lead_black": 13.503
+    },
+    "H1": {
+     "score_loss": 13.376,
+     "score_lead_black": 14.883
+    },
+    "J1": {
+     "score_loss": 18.429,
+     "score_lead_black": 19.937
+    }
+   },
+   "sgf_sha256": "8ee078b2f9125fe1923c673d94d7158aa3fadc263277e81634445bf29856cdc9"
+  },
+  "problem_06.sgf": {
+   "board_size": 9,
+   "to_play": "B",
+   "best_move": "F7",
+   "root_score_lead_black": -22.583,
+   "root_winrate_black": 0.001,
+   "engine_top_moves": [
+    "F7",
+    "E6",
+    "F6",
+    "E7",
+    "G7"
+   ],
+   "moves": {
+    "A9": {
+     "score_loss": 22.061,
+     "score_lead_black": -42.826
+    },
+    "B9": {
+     "score_loss": 13.271,
+     "score_lead_black": -34.036
+    },
+    "C9": {
+     "score_loss": 14.385,
+     "score_lead_black": -35.15
+    },
+    "D9": {
+     "score_loss": 12.778,
+     "score_lead_black": -33.543
+    },
+    "E9": {
+     "score_loss": 12.477,
+     "score_lead_black": -33.242
+    },
+    "F9": {
+     "score_loss": 12.033,
+     "score_lead_black": -32.798
+    },
+    "G9": {
+     "score_loss": 14.797,
+     "score_lead_black": -35.562
+    },
+    "H9": {
+     "score_loss": 16.051,
+     "score_lead_black": -36.816
+    },
+    "J9": {
+     "score_loss": 21.608,
+     "score_lead_black": -42.372
+    },
+    "A8": {
+     "score_loss": 12.737,
+     "score_lead_black": -33.502
+    },
+    "B8": {
+     "score_loss": 10.371,
+     "score_lead_black": -31.136
+    },
+    "C8": {
+     "score_loss": 8.278,
+     "score_lead_black": -29.042
+    },
+    "D8": {
+     "score_loss": 5.353,
+     "score_lead_black": -26.117
+    },
+    "E8": {
+     "score_loss": 5.663,
+     "score_lead_black": -26.428
+    },
+    "F8": {
+     "score_loss": 4.595,
+     "score_lead_black": -25.36
+    },
+    "G8": {
+     "score_loss": 6.095,
+     "score_lead_black": -26.86
+    },
+    "H8": {
+     "score_loss": 9.658,
+     "score_lead_black": -30.422
+    },
+    "J8": {
+     "score_loss": 15.39,
+     "score_lead_black": -36.155
+    },
+    "A7": {
+     "score_loss": 14.88,
+     "score_lead_black": -35.645
+    },
+    "B7": {
+     "score_loss": 10.479,
+     "score_lead_black": -31.244
+    },
+    "C7": {
+     "score_loss": 8.409,
+     "score_lead_black": -29.174
+    },
+    "D7": {
+     "score_loss": 3.655,
+     "score_lead_black": -24.419
+    },
+    "E7": {
+     "score_loss": 1.851,
+     "score_lead_black": -22.616
+    },
+    "F7": {
+     "score_loss": 0.0,
+     "score_lead_black": -20.765
+    },
+    "G7": {
+     "score_loss": 4.507,
+     "score_lead_black": -25.272
+    },
+    "H7": {
+     "score_loss": 7.765,
+     "score_lead_black": -28.53
+    },
+    "J7": {
+     "score_loss": 15.286,
+     "score_lead_black": -36.051
+    },
+    "A6": {
+     "score_loss": 12.799,
+     "score_lead_black": -33.563
+    },
+    "B6": {
+     "score_loss": 11.5,
+     "score_lead_black": -32.264
+    },
+    "D6": {
+     "score_loss": 8.488,
+     "score_lead_black": -29.253
+    },
+    "E6": {
+     "score_loss": 2.873,
+     "score_lead_black": -23.638
+    },
+    "F6": {
+     "score_loss": 2.497,
+     "score_lead_black": -23.262
+    },
+    "H6": {
+     "score_loss": 5.065,
+     "score_lead_black": -25.83
+    },
+    "J6": {
+     "score_loss": 14.103,
+     "score_lead_black": -34.868
+    },
+    "A5": {
+     "score_loss": 14.643,
+     "score_lead_black": -35.408
+    },
+    "B5": {
+     "score_loss": 8.705,
+     "score_lead_black": -29.47
+    },
+    "C5": {
+     "score_loss": 11.714,
+     "score_lead_black": -32.479
+    },
+    "D5": {
+     "score_loss": 6.614,
+     "score_lead_black": -27.379
+    },
+    "E5": {
+     "score_loss": 6.78,
+     "score_lead_black": -27.544
+    },
+    "F5": {
+     "score_loss": 13.913,
+     "score_lead_black": -34.677
+    },
+    "G5": {
+     "score_loss": 7.554,
+     "score_lead_black": -28.319
+    },
+    "H5": {
+     "score_loss": 6.947,
+     "score_lead_black": -27.712
+    },
+    "J5": {
+     "score_loss": 15.099,
+     "score_lead_black": -35.864
+    },
+    "A4": {
+     "score_loss": 17.668,
+     "score_lead_black": -38.433
+    },
+    "B4": {
+     "score_loss": 14.255,
+     "score_lead_black": -35.02
+    },
+    "C4": {
+     "score_loss": 14.579,
+     "score_lead_black": -35.344
+    },
+    "D4": {
+     "score_loss": 11.303,
+     "score_lead_black": -32.068
+    },
+    "E4": {
+     "score_loss": 9.878,
+     "score_lead_black": -30.643
+    },
+    "G4": {
+     "score_loss": 13.736,
+     "score_lead_black": -34.5
+    },
+    "H4": {
+     "score_loss": 10.076,
+     "score_lead_black": -30.84
+    },
+    "J4": {
+     "score_loss": 15.026,
+     "score_lead_black": -35.791
+    },
+    "F3": {
+     "score_loss": 13.943,
+     "score_lead_black": -34.708
+    },
+    "G3": {
+     "score_loss": 12.783,
+     "score_lead_black": -33.548
+    },
+    "H3": {
+     "score_loss": 11.407,
+     "score_lead_black": -32.172
+    },
+    "J3": {
+     "score_loss": 16.347,
+     "score_lead_black": -37.112
+    },
+    "F2": {
+     "score_loss": 13.108,
+     "score_lead_black": -33.872
+    },
+    "G2": {
+     "score_loss": 8.851,
+     "score_lead_black": -29.616
+    },
+    "H2": {
+     "score_loss": 12.63,
+     "score_lead_black": -33.395
+    },
+    "J2": {
+     "score_loss": 14.391,
+     "score_lead_black": -35.155
+    },
+    "A1": {
+     "score_loss": 34.287,
+     "score_lead_black": -55.052
+    },
+    "B1": {
+     "score_loss": 10.457,
+     "score_lead_black": -31.222
+    },
+    "C1": {
+     "score_loss": 33.765,
+     "score_lead_black": -54.53
+    },
+    "F1": {
+     "score_loss": 17.615,
+     "score_lead_black": -38.379
+    },
+    "G1": {
+     "score_loss": 15.502,
+     "score_lead_black": -36.267
+    },
+    "H1": {
+     "score_loss": 14.37,
+     "score_lead_black": -35.135
+    },
+    "J1": {
+     "score_loss": 22.382,
+     "score_lead_black": -43.147
+    }
+   },
+   "sgf_sha256": "b3a34c6b13a8675abf1a3db4f137b79b15598915f761eec12a2d8b5579fa62f7"
+  },
+  "problem_07.sgf": {
+   "board_size": 9,
+   "to_play": "B",
+   "best_move": "E3",
+   "root_score_lead_black": 28.544,
+   "root_winrate_black": 0.9984,
+   "engine_top_moves": [
+    "E3",
+    "F3",
+    "E4",
+    "E2",
+    "D4"
+   ],
+   "moves": {
+    "A9": {
+     "score_loss": 20.733,
+     "score_lead_black": 9.211
+    },
+    "B9": {
+     "score_loss": 17.197,
+     "score_lead_black": 12.747
+    },
+    "C9": {
+     "score_loss": 17.086,
+     "score_lead_black": 12.858
+    },
+    "D9": {
+     "score_loss": 19.675,
+     "score_lead_black": 10.269
+    },
+    "G9": {
+     "score_loss": 20.868,
+     "score_lead_black": 9.075
+    },
+    "H9": {
+     "score_loss": 12.893,
+     "score_lead_black": 17.051
+    },
+    "J9": {
+     "score_loss": 20.792,
+     "score_lead_black": 9.152
+    },
+    "A8": {
+     "score_loss": 18.056,
+     "score_lead_black": 11.888
+    },
+    "B8": {
+     "score_loss": 14.611,
+     "score_lead_black": 15.333
+    },
+    "C8": {
+     "score_loss": 14.737,
+     "score_lead_black": 15.207
+    },
+    "D8": {
+     "score_loss": 17.424,
+     "score_lead_black": 12.519
+    },
+    "A7": {
+     "score_loss": 17.351,
+     "score_lead_black": 12.593
+    },
+    "B7": {
+     "score_loss": 13.457,
+     "score_lead_black": 16.487
+    },
+    "C7": {
+     "score_loss": 14.102,
+     "score_lead_black": 15.841
+    },
+    "D7": {
+     "score_loss": 15.998,
+     "score_lead_black": 13.946
+    },
+    "A6": {
+     "score_loss": 15.394,
+     "score_lead_black": 14.55
+    },
+    "B6": {
+     "score_loss": 13.884,
+     "score_lead_black": 16.06
+    },
+    "D6": {
+     "score_loss": 11.987,
+     "score_lead_black": 17.957
+    },
+    "E6": {
+     "score_loss": 14.597,
+     "score_lead_black": 15.346
+    },
+    "F6": {
+     "score_loss": 16.577,
+     "score_lead_black": 13.367
+    },
+    "G6": {
+     "score_loss": 18.676,
+     "score_lead_black": 11.267
+    },
+    "H6": {
+     "score_loss": 18.994,
+     "score_lead_black": 10.95
+    },
+    "J6": {
+     "score_loss": 17.019,
+     "score_lead_black": 12.925
+    },
+    "A5": {
+     "score_loss": 14.895,
+     "score_lead_black": 15.048
+    },
+    "B5": {
+     "score_loss": 9.814,
+     "score_lead_black": 20.13
+    },
+    "C5": {
+     "score_loss": 9.7,
+     "score_lead_black": 20.244
+    },
+    "D5": {
+     "score_loss": 8.425,
+     "score_lead_black": 21.519
+    },
+    "E5": {
+     "score_loss": 12.575,
+     "score_lead_black": 17.368
+    },
+    "F5": {
+     "score_loss": 10.923,
+     "score_lead_black": 19.021
+    },
+    "G5": {
+     "score_loss": 13.168,
+     "score_lead_black": 16.775
+    },
+    "H5": {
+     "score_loss": 11.953,
+     "score_lead_black": 17.991
+    },
+    "J5": {
+     "score_loss": 12.967,
+     "score_lead_black": 16.977
+    },
+    "A4": {
+     "score_loss": 14.119,
+     "score_lead_black": 15.825
+    },
+    "B4": {
+     "score_loss": 8.383,
+     "score_lead_black": 21.561
+    },
+    "C4": {
+     "score_loss": 7.739,
+     "score_lead_black": 22.205
+    },
+    "D4": {
+     "score_loss": 5.601,
+     "score_lead_black": 24.343
+    },
+    "E4": {
+     "score_loss": 2.573,
+     "score_lead_black": 27.371
+    },
+    "F4": {
+     "score_loss": 7.164,
+     "score_lead_black": 22.779
+    },
+    "H4": {
+     "score_loss": 12.001,
+     "score_lead_black": 17.943
+    },
+    "J4": {
+     "score_loss": 12.469,
+     "score_lead_black": 17.475
+    },
+    "A3": {
+     "score_loss": 15.181,
+     "score_lead_black": 14.763
+    },
+    "B3": {
+     "score_loss": 9.959,
+     "score_lead_black": 19.985
+    },
+    "D3": {
+     "score_loss": 4.772,
+     "score_lead_black": 25.172
+    },
+    "E3": {
+     "score_loss": 0.0,
+     "score_lead_black": 29.944
+    },
+    "F3": {
+     "score_loss": 2.182,
+     "score_lead_black": 27.762
+    },
+    "G3": {
+     "score_loss": 10.459,
+     "score_lead_black": 19.485
+    },
+    "H3": {
+     "score_loss": 10.348,
+     "score_lead_black": 19.596
+    },
+    "J3": {
+     "score_loss": 13.373,
+     "score_lead_black": 16.57
+    },
+    "A2": {
+     "score_loss": 16.006,
+     "score_lead_black": 13.938
+    },
+    "B2": {
+     "score_loss": 13.044,
+     "score_lead_black": 16.9
+    },
+    "C2": {
+     "score_loss": 10.149,
+     "score_lead_black": 19.794
+    },
+    "D2": {
+     "score_loss": 5.386,
+     "score_lead_black": 24.558
+    },
+    "E2": {
+     "score_loss": 3.66,
+     "score_lead_black": 26.284
+    },
+    "F2": {
+     "score_loss": 7.312,
+     "score_lead_black": 22.632
+    },
+    "G2": {
+     "score_loss": 6.909,
+     "score_lead_black": 23.035
+    },
+    "H2": {
+     "score_loss": 12.125,
+     "score_lead_black": 17.819
+    },
+    "J2": {
+     "score_loss": 15.095,
+     "score_lead_black": 14.849
+    },
+    "A1": {
+     "score_loss": 21.439,
+     "score_lead_black": 8.505
+    },
+    "B1": {
+     "score_loss": 15.416,
+     "score_lead_black": 14.528
+    },
+    "C1": {
+     "score_loss": 13.609,
+     "score_lead_black": 16.335
+    },
+    "D1": {
+     "score_loss": 14.207,
+     "score_lead_black": 15.736
+    },
+    "E1": {
+     "score_loss": 12.418,
+     "score_lead_black": 17.526
+    },
+    "F1": {
+     "score_loss": 13.75,
+     "score_lead_black": 16.194
+    },
+    "G1": {
+     "score_loss": 16.723,
+     "score_lead_black": 13.221
+    },
+    "H1": {
+     "score_loss": 15.592,
+     "score_lead_black": 14.352
+    },
+    "J1": {
+     "score_loss": 20.454,
+     "score_lead_black": 9.49
+    }
+   },
+   "sgf_sha256": "a9353cd75ff97cff94bc49700678c46d20690b78cda2aefaea9b2aeed7f5a411"
+  },
+  "problem_08.sgf": {
+   "board_size": 9,
+   "to_play": "W",
+   "best_move": "D7",
+   "root_score_lead_black": 10.659,
+   "root_winrate_black": 0.9962,
+   "engine_top_moves": [
+    "D7",
+    "C5",
+    "D6",
+    "E7",
+    "C6"
+   ],
+   "moves": {
+    "A9": {
+     "score_loss": 13.291,
+     "score_lead_black": 23.628
+    },
+    "B9": {
+     "score_loss": 8.289,
+     "score_lead_black": 18.627
+    },
+    "C9": {
+     "score_loss": 8.729,
+     "score_lead_black": 19.067
+    },
+    "D9": {
+     "score_loss": 7.383,
+     "score_lead_black": 17.721
+    },
+    "E9": {
+     "score_loss": 8.298,
+     "score_lead_black": 18.636
+    },
+    "F9": {
+     "score_loss": 9.484,
+     "score_lead_black": 19.822
+    },
+    "G9": {
+     "score_loss": 9.544,
+     "score_lead_black": 19.881
+    },
+    "H9": {
+     "score_loss": 8.897,
+     "score_lead_black": 19.235
+    },
+    "J9": {
+     "score_loss": 14.206,
+     "score_lead_black": 24.543
+    },
+    "A8": {
+     "score_loss": 11.072,
+     "score_lead_black": 21.409
+    },
+    "B8": {
+     "score_loss": 5.404,
+     "score_lead_black": 15.741
+    },
+    "C8": {
+     "score_loss": 4.119,
+     "score_lead_black": 14.456
+    },
+    "D8": {
+     "score_loss": 2.905,
+     "score_lead_black": 13.242
+    },
+    "E8": {
+     "score_loss": 1.334,
+     "score_lead_black": 11.672
+    },
+    "F8": {
+     "score_loss": 5.148,
+     "score_lead_black": 15.486
+    },
+    "G8": {
+     "score_loss": 8.293,
+     "score_lead_black": 18.63
+    },
+    "H8": {
+     "score_loss": 6.667,
+     "score_lead_black": 17.005
+    },
+    "J8": {
+     "score_loss": 7.973,
+     "score_lead_black": 18.31
+    },
+    "A7": {
+     "score_loss": 10.983,
+     "score_lead_black": 21.32
+    },
+    "B7": {
+     "score_loss": 5.229,
+     "score_lead_black": 15.566
+    },
+    "D7": {
+     "score_loss": 0.0,
+     "score_lead_black": 10.337
+    },
+    "E7": {
+     "score_loss": 1.826,
+     "score_lead_black": 12.164
+    },
+    "F7": {
+     "score_loss": 5.548,
+     "score_lead_black": 15.885
+    },
+    "H7": {
+     "score_loss": 6.337,
+     "score_lead_black": 16.674
+    },
+    "J7": {
+     "score_loss": 7.713,
+     "score_lead_black": 18.05
+    },
+    "A6": {
+     "score_loss": 9.451,
+     "score_lead_black": 19.789
+    },
+    "B6": {
+     "score_loss": 1.447,
+     "score_lead_black": 11.784
+    },
+    "C6": {
+     "score_loss": 0.923,
+     "score_lead_black": 11.26
+    },
+    "D6": {
+     "score_loss": 1.163,
+     "score_lead_black": 11.5
+    },
+    "E6": {
+     "score_loss": 1.237,
+     "score_lead_black": 11.575
+    },
+    "F6": {
+     "score_loss": 2.833,
+     "score_lead_black": 13.17
+    },
+    "G6": {
+     "score_loss": 7.202,
+     "score_lead_black": 17.54
+    },
+    "H6": {
+     "score_loss": 3.658,
+     "score_lead_black": 13.996
+    },
+    "J6": {
+     "score_loss": 7.291,
+     "score_lead_black": 17.629
+    },
+    "A5": {
+     "score_loss": 8.771,
+     "score_lead_black": 19.108
+    },
+    "B5": {
+     "score_loss": 1.428,
+     "score_lead_black": 11.765
+    },
+    "C5": {
+     "score_loss": 0.59,
+     "score_lead_black": 10.928
+    },
+    "D5": {
+     "score_loss": 0.819,
+     "score_lead_black": 11.156
+    },
+    "E5": {
+     "score_loss": 2.404,
+     "score_lead_black": 12.741
+    },
+    "F5": {
+     "score_loss": 2.441,
+     "score_lead_black": 12.779
+    },
+    "G5": {
+     "score_loss": 4.287,
+     "score_lead_black": 14.625
+    },
+    "H5": {
+     "score_loss": 5.946,
+     "score_lead_black": 16.283
+    },
+    "J5": {
+     "score_loss": 9.34,
+     "score_lead_black": 19.678
+    },
+    "A4": {
+     "score_loss": 8.811,
+     "score_lead_black": 19.149
+    },
+    "B4": {
+     "score_loss": 2.492,
+     "score_lead_black": 12.829
+    },
+    "C4": {
+     "score_loss": 1.757,
+     "score_lead_black": 12.094
+    },
+    "D4": {
+     "score_loss": 1.712,
+     "score_lead_black": 12.049
+    },
+    "E4": {
+     "score_loss": 1.876,
+     "score_lead_black": 12.214
+    },
+    "F4": {
+     "score_loss": 8.832,
+     "score_lead_black": 19.17
+    },
+    "A3": {
+     "score_loss": 10.125,
+     "score_lead_black": 20.463
+    },
+    "B3": {
+     "score_loss": 5.524,
+     "score_lead_black": 15.861
+    },
+    "C3": {
+     "score_loss": 5.606,
+     "score_lead_black": 15.944
+    },
+    "D3": {
+     "score_loss": 3.484,
+     "score_lead_black": 13.821
+    },
+    "E3": {
+     "score_loss": 4.28,
+     "score_lead_black": 14.617
+    },
+    "A2": {
+     "score_loss": 9.374,
+     "score_lead_black": 19.712
+    },
+    "B2": {
+     "score_loss": 9.269,
+     "score_lead_black": 19.607
+    },
+    "D2": {
+     "score_loss": 7.097,
+     "score_lead_black": 17.435
+    },
+    "E2": {
+     "score_loss": 5.906,
+     "score_lead_black": 16.243
+    },
+    "J2": {
+     "score_loss": 23.939,
+     "score_lead_black": 34.276
+    },
+    "A1": {
+     "score_loss": 14.393,
+     "score_lead_black": 24.73
+    },
+    "B1": {
+     "score_loss": 9.641,
+     "score_lead_black": 19.979
+    },
+    "C1": {
+     "score_loss": 11.13,
+     "score_lead_black": 21.467
+    },
+    "D1": {
+     "score_loss": 9.389,
+     "score_lead_black": 19.726
+    },
+    "E1": {
+     "score_loss": 10.109,
+     "score_lead_black": 20.447
+    },
+    "H1": {
+     "score_loss": 23.961,
+     "score_lead_black": 34.298
+    },
+    "J1": {
+     "score_loss": 4.244,
+     "score_lead_black": 14.581
+    }
+   },
+   "sgf_sha256": "49dc21cc325716d07048760506ed479905fbc167be28393f1bd0dc22f5203c51"
+  },
+  "problem_09.sgf": {
+   "board_size": 9,
+   "to_play": "B",
+   "best_move": "E6",
+   "root_score_lead_black": -5.562,
+   "root_winrate_black": 0.0138,
+   "engine_top_moves": [
+    "E6",
+    "E2",
+    "E4",
+    "G7",
+    "D2"
+   ],
+   "moves": {
+    "A9": {
+     "score_loss": 16.443,
+     "score_lead_black": -21.766
+    },
+    "B9": {
+     "score_loss": 13.014,
+     "score_lead_black": -18.337
+    },
+    "C9": {
+     "score_loss": 12.674,
+     "score_lead_black": -17.997
+    },
+    "D9": {
+     "score_loss": 10.754,
+     "score_lead_black": -16.077
+    },
+    "E9": {
+     "score_loss": 10.583,
+     "score_lead_black": -15.906
+    },
+    "F9": {
+     "score_loss": 11.356,
+     "score_lead_black": -16.679
+    },
+    "G9": {
+     "score_loss": 12.127,
+     "score_lead_black": -17.45
+    },
+    "H9": {
+     "score_loss": 12.889,
+     "score_lead_black": -18.212
+    },
+    "J9": {
+     "score_loss": 16.617,
+     "score_lead_black": -21.94
+    },
+    "A8": {
+     "score_loss": 13.982,
+     "score_lead_black": -19.305
+    },
+    "B8": {
+     "score_loss": 10.985,
+     "score_lead_black": -16.308
+    },
+    "C8": {
+     "score_loss": 8.505,
+     "score_lead_black": -13.828
+    },
+    "D8": {
+     "score_loss": 6.27,
+     "score_lead_black": -11.593
+    },
+    "E8": {
+     "score_loss": 5.784,
+     "score_lead_black": -11.107
+    },
+    "F8": {
+     "score_loss": 5.449,
+     "score_lead_black": -10.772
+    },
+    "G8": {
+     "score_loss": 5.273,
+     "score_lead_black": -10.596
+    },
+    "H8": {
+     "score_loss": 9.274,
+     "score_lead_black": -14.597
+    },
+    "J8": {
+     "score_loss": 12.675,
+     "score_lead_black": -17.998
+    },
+    "A7": {
+     "score_loss": 15.036,
+     "score_lead_black": -20.359
+    },
+    "B7": {
+     "score_loss": 11.339,
+     "score_lead_black": -16.662
+    },
+    "C7": {
+     "score_loss": 9.584,
+     "score_lead_black": -14.907
+    },
+    "D7": {
+     "score_loss": 6.764,
+     "score_lead_black": -12.087
+    },
+    "E7": {
+     "score_loss": 6.275,
+     "score_lead_black": -11.598
+    },
+    "F7": {
+     "score_loss": 4.995,
+     "score_lead_black": -10.318
+    },
+    "G7": {
+     "score_loss": 4.632,
+     "score_lead_black": -9.955
+    },
+    "H7": {
+     "score_loss": 6.844,
+     "score_lead_black": -12.167
+    },
+    "J7": {
+     "score_loss": 13.397,
+     "score_lead_black": -18.72
+    },
+    "A6": {
+     "score_loss": 14.608,
+     "score_lead_black": -19.931
+    },
+    "B6": {
+     "score_loss": 13.489,
+     "score_lead_black": -18.812
+    },
+    "D6": {
+     "score_loss": 9.422,
+     "score_lead_black": -14.745
+    },
+    "E6": {
+     "score_loss": 0.0,
+     "score_lead_black": -5.323
+    },
+    "F6": {
+     "score_loss": 6.517,
+     "score_lead_black": -11.84
+    },
+    "H6": {
+     "score_loss": 6.329,
+     "score_lead_black": -11.652
+    },
+    "J6": {
+     "score_loss": 13.788,
+     "score_lead_black": -19.111
+    },
+    "A5": {
+     "score_loss": 14.648,
+     "score_lead_black": -19.971
+    },
+    "B5": {
+     "score_loss": 11.968,
+     "score_lead_black": -17.291
+    },
+    "C5": {
+     "score_loss": 13.073,
+     "score_lead_black": -18.396
+    },
+    "F5": {
+     "score_loss": 9.847,
+     "score_lead_black": -15.17
+    },
+    "G5": {
+     "score_loss": 6.234,
+     "score_lead_black": -11.557
+    },
+    "H5": {
+     "score_loss": 6.375,
+     "score_lead_black": -11.698
+    },
+    "J5": {
+     "score_loss": 12.828,
+     "score_lead_black": -18.151
+    },
+    "A4": {
+     "score_loss": 14.354,
+     "score_lead_black": -19.677
+    },
+    "B4": {
+     "score_loss": 12.009,
+     "score_lead_black": -17.332
+    },
+    "E4": {
+     "score_loss": 2.117,
+     "score_lead_black": -7.44
+    },
+    "G4": {
+     "score_loss": 8.086,
+     "score_lead_black": -13.409
+    },
+    "H4": {
+     "score_loss": 7.172,
+     "score_lead_black": -12.495
+    },
+    "J4": {
+     "score_loss": 13.681,
+     "score_lead_black": -19.004
+    },
+    "A3": {
+     "score_loss": 14.439,
+     "score_lead_black": -19.762
+    },
+    "B3": {
+     "score_loss": 11.335,
+     "score_lead_black": -16.658
+    },
+    "C3": {
+     "score_loss": 7.526,
+     "score_lead_black": -12.849
+    },
+    "F3": {
+     "score_loss": 9.798,
+     "score_lead_black": -15.121
+    },
+    "G3": {
+     "score_loss": 8.097,
+     "score_lead_black": -13.42
+    },
+    "H3": {
+     "score_loss": 9.684,
+     "score_lead_black": -15.007
+    },
+    "J3": {
+     "score_loss": 14.127,
+     "score_lead_black": -19.45
+    },
+    "A2": {
+     "score_loss": 14.628,
+     "score_lead_black": -19.951
+    },
+    "B2": {
+     "score_loss": 12.123,
+     "score_lead_black": -17.446
+    },
+    "C2": {
+     "score_loss": 7.008,
+     "score_lead_black": -12.331
+    },
+    "D2": {
+     "score_loss": 4.629,
+     "score_lead_black": -9.952
+    },
+    "E2": {
+     "score_loss": 1.932,
+     "score_lead_black": -7.255
+    },
+    "F2": {
+     "score_loss": 5.358,
+     "score_lead_black": -10.681
+    },
+    "G2": {
+     "score_loss": 9.937,
+     "score_lead_black": -15.26
+    },
+    "H2": {
+     "score_loss": 10.415,
+     "score_lead_black": -15.738
+    },
+    "J2": {
+     "score_loss": 13.453,
+     "score_lead_black": -18.776
+    },
+    "A1": {
+     "score_loss": 16.272,
+     "score_lead_black": -21.595
+    },
+    "B1": {
+     "score_loss": 14.54,
+     "score_lead_black": -19.863
+    },
+    "C1": {
+     "score_loss": 13.205,
+     "score_lead_black": -18.528
+    },
+    "D1": {
+     "score_loss": 9.193,
+     "score_lead_black": -14.516
+    },
+    "E1": {
+     "score_loss": 10.925,
+     "score_lead_black": -16.248
+    },
+    "F1": {
+     "score_loss": 12.253,
+     "score_lead_black": -17.576
+    },
+    "G1": {
+     "score_loss": 13.426,
+     "score_lead_black": -18.749
+    },
+    "H1": {
+     "score_loss": 13.206,
+     "score_lead_black": -18.529
+    },
+    "J1": {
+     "score_loss": 16.5,
+     "score_lead_black": -21.823
+    }
+   },
+   "sgf_sha256": "c34f97e07114ca51c61f450c9333f958514084c5923c4f2a7811085d9d868aab"
+  },
+  "problem_10.sgf": {
+   "board_size": 9,
+   "to_play": "B",
+   "best_move": "G6",
+   "root_score_lead_black": -0.974,
+   "root_winrate_black": 0.2339,
+   "engine_top_moves": [
+    "G6",
+    "C4",
+    "D3",
+    "F7",
+    "G5"
+   ],
+   "moves": {
+    "A9": {
+     "score_loss": 12.171,
+     "score_lead_black": -13.124
+    },
+    "B9": {
+     "score_loss": 8.807,
+     "score_lead_black": -9.76
+    },
+    "C9": {
+     "score_loss": 8.313,
+     "score_lead_black": -9.266
+    },
+    "D9": {
+     "score_loss": 7.552,
+     "score_lead_black": -8.505
+    },
+    "E9": {
+     "score_loss": 6.81,
+     "score_lead_black": -7.763
+    },
+    "F9": {
+     "score_loss": 7.472,
+     "score_lead_black": -8.425
+    },
+    "G9": {
+     "score_loss": 7.728,
+     "score_lead_black": -8.681
+    },
+    "H9": {
+     "score_loss": 8.107,
+     "score_lead_black": -9.06
+    },
+    "J9": {
+     "score_loss": 12.291,
+     "score_lead_black": -13.244
+    },
+    "A8": {
+     "score_loss": 8.911,
+     "score_lead_black": -9.864
+    },
+    "B8": {
+     "score_loss": 5.959,
+     "score_lead_black": -6.912
+    },
+    "C8": {
+     "score_loss": 6.451,
+     "score_lead_black": -7.404
+    },
+    "D8": {
+     "score_loss": 3.146,
+     "score_lead_black": -4.099
+    },
+    "E8": {
+     "score_loss": 0.698,
+     "score_lead_black": -1.651
+    },
+    "F8": {
+     "score_loss": 1.54,
+     "score_lead_black": -2.493
+    },
+    "G8": {
+     "score_loss": 2.899,
+     "score_lead_black": -3.852
+    },
+    "H8": {
+     "score_loss": 4.176,
+     "score_lead_black": -5.129
+    },
+    "J8": {
+     "score_loss": 8.191,
+     "score_lead_black": -9.144
+    },
+    "A7": {
+     "score_loss": 8.228,
+     "score_lead_black": -9.181
+    },
+    "B7": {
+     "score_loss": 6.538,
+     "score_lead_black": -7.491
+    },
+    "D7": {
+     "score_loss": 3.756,
+     "score_lead_black": -4.709
+    },
+    "E7": {
+     "score_loss": 0.302,
+     "score_lead_black": -1.255
+    },
+    "F7": {
+     "score_loss": 0.0,
+     "score_lead_black": -0.938
+    },
+    "H7": {
+     "score_loss": 2.846,
+     "score_lead_black": -3.798
+    },
+    "J7": {
+     "score_loss": 7.782,
+     "score_lead_black": -8.735
+    },
+    "A6": {
+     "score_loss": 7.526,
+     "score_lead_black": -8.479
+    },
+    "B6": {
+     "score_loss": 3.186,
+     "score_lead_black": -4.139
+    },
+    "C6": {
+     "score_loss": 3.714,
+     "score_lead_black": -4.667
+    },
+    "D6": {
+     "score_loss": 1.73,
+     "score_lead_black": -2.683
+    },
+    "E6": {
+     "score_loss": 1.235,
+     "score_lead_black": -2.188
+    },
+    "F6": {
+     "score_loss": 0.769,
+     "score_lead_black": -1.722
+    },
+    "G6": {
+     "score_loss": 0.0,
+     "score_lead_black": -0.953
+    },
+    "H6": {
+     "score_loss": 1.372,
+     "score_lead_black": -2.325
+    },
+    "J6": {
+     "score_loss": 7.507,
+     "score_lead_black": -8.46
+    },
+    "A5": {
+     "score_loss": 6.79,
+     "score_lead_black": -7.743
+    },
+    "B5": {
+     "score_loss": 0.601,
+     "score_lead_black": -1.554
+    },
+    "C5": {
+     "score_loss": 0.119,
+     "score_lead_black": -1.072
+    },
+    "D5": {
+     "score_loss": 1.121,
+     "score_lead_black": -2.074
+    },
+    "E5": {
+     "score_loss": 0.61,
+     "score_lead_black": -1.563
+    },
+    "F5": {
+     "score_loss": 1.181,
+     "score_lead_black": -2.134
+    },
+    "G5": {
+     "score_loss": 0.108,
+     "score_lead_black": -1.061
+    },
+    "H5": {
+     "score_loss": 0.715,
+     "score_lead_black": -1.668
+    },
+    "J5": {
+     "score_loss": 6.78,
+     "score_lead_black": -7.733
+    },
+    "A4": {
+     "score_loss": 7.594,
+     "score_lead_black": -8.547
+    },
+    "B4": {
+     "score_loss": 1.404,
+     "score_lead_black": -2.357
+    },
+    "C4": {
+     "score_loss": 0.0,
+     "score_lead_black": -0.907
+    },
+    "D4": {
+     "score_loss": 0.711,
+     "score_lead_black": -1.664
+    },
+    "E4": {
+     "score_loss": 1.122,
+     "score_lead_black": -2.075
+    },
+    "F4": {
+     "score_loss": 1.734,
+     "score_lead_black": -2.687
+    },
+    "G4": {
+     "score_loss": 3.459,
+     "score_lead_black": -4.412
+    },
+    "H4": {
+     "score_loss": 3.163,
+     "score_lead_black": -4.116
+    },
+    "J4": {
+     "score_loss": 7.529,
+     "score_lead_black": -8.482
+    },
+    "A3": {
+     "score_loss": 7.776,
+     "score_lead_black": -8.729
+    },
+    "B3": {
+     "score_loss": 2.994,
+     "score_lead_black": -3.947
+    },
+    "D3": {
+     "score_loss": 0.0,
+     "score_lead_black": -0.943
+    },
+    "E3": {
+     "score_loss": 0.052,
+     "score_lead_black": -1.005
+    },
+    "F3": {
+     "score_loss": 3.842,
+     "score_lead_black": -4.795
+    },
+    "H3": {
+     "score_loss": 6.597,
+     "score_lead_black": -7.55
+    },
+    "J3": {
+     "score_loss": 8.326,
+     "score_lead_black": -9.278
+    },
+    "A2": {
+     "score_loss": 8.077,
+     "score_lead_black": -9.03
+    },
+    "B2": {
+     "score_loss": 4.161,
+     "score_lead_black": -5.114
+    },
+    "C2": {
+     "score_loss": 2.827,
+     "score_lead_black": -3.78
+    },
+    "D2": {
+     "score_loss": 1.056,
+     "score_lead_black": -2.009
+    },
+    "E2": {
+     "score_loss": 0.557,
+     "score_lead_black": -1.51
+    },
+    "F2": {
+     "score_loss": 3.133,
+     "score_lead_black": -4.086
+    },
+    "G2": {
+     "score_loss": 6.561,
+     "score_lead_black": -7.514
+    },
+    "H2": {
+     "score_loss": 6.021,
+     "score_lead_black": -6.974
+    },
+    "J2": {
+     "score_loss": 8.791,
+     "score_lead_black": -9.744
+    },
+    "A1": {
+     "score_loss": 12.263,
+     "score_lead_black": -13.216
+    },
+    "B1": {
+     "score_loss": 8.101,
+     "score_lead_black": -9.054
+    },
+    "C1": {
+     "score_loss": 7.699,
+     "score_lead_black": -8.652
+    },
+    "D1": {
+     "score_loss": 7.493,
+     "score_lead_black": -8.446
+    },
+    "E1": {
+     "score_loss": 6.828,
+     "score_lead_black": -7.781
+    },
+    "F1": {
+     "score_loss": 7.568,
+     "score_lead_black": -8.521
+    },
+    "G1": {
+     "score_loss": 8.336,
+     "score_lead_black": -9.289
+    },
+    "H1": {
+     "score_loss": 8.859,
+     "score_lead_black": -9.812
+    },
+    "J1": {
+     "score_loss": 12.295,
+     "score_lead_black": -13.248
+    }
+   },
+   "sgf_sha256": "843e120ba6d3260e13967dacb23d80d44a9e9d17238e6b5579a8380ee44308f8"
+  },
+  "problem_11.sgf": {
+   "board_size": 9,
+   "to_play": "B",
+   "best_move": "C5",
+   "root_score_lead_black": 3.883,
+   "root_winrate_black": 0.9947,
+   "engine_top_moves": [
+    "C5",
+    "B5",
+    "B6",
+    "C6",
+    "B4"
+   ],
+   "moves": {
+    "A9": {
+     "score_loss": 10.729,
+     "score_lead_black": -6.779
+    },
+    "B9": {
+     "score_loss": 10.27,
+     "score_lead_black": -6.321
+    },
+    "C9": {
+     "score_loss": 10.896,
+     "score_lead_black": -6.947
+    },
+    "D9": {
+     "score_loss": 10.693,
+     "score_lead_black": -6.743
+    },
+    "E9": {
+     "score_loss": 10.536,
+     "score_lead_black": -6.587
+    },
+    "F9": {
+     "score_loss": 10.57,
+     "score_lead_black": -6.62
+    },
+    "G9": {
+     "score_loss": 10.453,
+     "score_lead_black": -6.504
+    },
+    "H9": {
+     "score_loss": 10.725,
+     "score_lead_black": -6.776
+    },
+    "J9": {
+     "score_loss": 10.816,
+     "score_lead_black": -6.867
+    },
+    "A8": {
+     "score_loss": 8.614,
+     "score_lead_black": -4.665
+    },
+    "B8": {
+     "score_loss": 7.748,
+     "score_lead_black": -3.799
+    },
+    "C8": {
+     "score_loss": 7.778,
+     "score_lead_black": -3.829
+    },
+    "D8": {
+     "score_loss": 8.283,
+     "score_lead_black": -4.333
+    },
+    "E8": {
+     "score_loss": 6.988,
+     "score_lead_black": -3.039
+    },
+    "F8": {
+     "score_loss": 8.694,
+     "score_lead_black": -4.744
+    },
+    "G8": {
+     "score_loss": 7.889,
+     "score_lead_black": -3.94
+    },
+    "H8": {
+     "score_loss": 6.204,
+     "score_lead_black": -2.255
+    },
+    "J8": {
+     "score_loss": 9.01,
+     "score_lead_black": -5.061
+    },
+    "A7": {
+     "score_loss": 8.05,
+     "score_lead_black": -4.101
+    },
+    "B7": {
+     "score_loss": 7.298,
+     "score_lead_black": -3.349
+    },
+    "E7": {
+     "score_loss": 3.816,
+     "score_lead_black": 0.133
+    },
+    "H7": {
+     "score_loss": 5.202,
+     "score_lead_black": -1.252
+    },
+    "J7": {
+     "score_loss": 8.07,
+     "score_lead_black": -4.12
+    },
+    "A6": {
+     "score_loss": 8.245,
+     "score_lead_black": -4.296
+    },
+    "B6": {
+     "score_loss": 0.643,
+     "score_lead_black": 3.306
+    },
+    "C6": {
+     "score_loss": 0.0,
+     "score_lead_black": 3.97
+    },
+    "D6": {
+     "score_loss": 6.442,
+     "score_lead_black": -2.492
+    },
+    "E6": {
+     "score_loss": 4.914,
+     "score_lead_black": -0.965
+    },
+    "F6": {
+     "score_loss": 8.204,
+     "score_lead_black": -4.255
+    },
+    "G6": {
+     "score_loss": 6.178,
+     "score_lead_black": -2.229
+    },
+    "H6": {
+     "score_loss": 3.332,
+     "score_lead_black": 0.617
+    },
+    "J6": {
+     "score_loss": 7.217,
+     "score_lead_black": -3.268
+    },
+    "A5": {
+     "score_loss": 5.839,
+     "score_lead_black": -1.89
+    },
+    "B5": {
+     "score_loss": 1.154,
+     "score_lead_black": 2.795
+    },
+    "C5": {
+     "score_loss": 0.0,
+     "score_lead_black": 3.949
+    },
+    "D5": {
+     "score_loss": 4.642,
+     "score_lead_black": -0.693
+    },
+    "F5": {
+     "score_loss": 7.144,
+     "score_lead_black": -3.195
+    },
+    "H5": {
+     "score_loss": 6.391,
+     "score_lead_black": -2.442
+    },
+    "J5": {
+     "score_loss": 8.568,
+     "score_lead_black": -4.619
+    },
+    "A4": {
+     "score_loss": 5.738,
+     "score_lead_black": -1.789
+    },
+    "B4": {
+     "score_loss": 2.97,
+     "score_lead_black": 0.98
+    },
+    "C4": {
+     "score_loss": 1.794,
+     "score_lead_black": 2.156
+    },
+    "D4": {
+     "score_loss": 4.542,
+     "score_lead_black": -0.592
+    },
+    "E4": {
+     "score_loss": 5.301,
+     "score_lead_black": -1.352
+    },
+    "F4": {
+     "score_loss": 6.779,
+     "score_lead_black": -2.829
+    },
+    "G4": {
+     "score_loss": 7.244,
+     "score_lead_black": -3.295
+    },
+    "H4": {
+     "score_loss": 7.042,
+     "score_lead_black": -3.092
+    },
+    "J4": {
+     "score_loss": 9.591,
+     "score_lead_black": -5.641
+    },
+    "A3": {
+     "score_loss": 6.782,
+     "score_lead_black": -2.832
+    },
+    "B3": {
+     "score_loss": 6.521,
+     "score_lead_black": -2.571
+    },
+    "D3": {
+     "score_loss": 5.378,
+     "score_lead_black": -1.428
+    },
+    "E3": {
+     "score_loss": 5.674,
+     "score_lead_black": -1.725
+    },
+    "F3": {
+     "score_loss": 7.666,
+     "score_lead_black": -3.717
+    },
+    "H3": {
+     "score_loss": 8.206,
+     "score_lead_black": -4.256
+    },
+    "J3": {
+     "score_loss": 9.647,
+     "score_lead_black": -5.697
+    },
+    "A2": {
+     "score_loss": 9.486,
+     "score_lead_black": -5.536
+    },
+    "B2": {
+     "score_loss": 7.057,
+     "score_lead_black": -3.108
+    },
+    "C2": {
+     "score_loss": 6.999,
+     "score_lead_black": -3.05
+    },
+    "D2": {
+     "score_loss": 5.647,
+     "score_lead_black": -1.698
+    },
+    "E2": {
+     "score_loss": 6.27,
+     "score_lead_black": -2.321
+    },
+    "F2": {
+     "score_loss": 7.216,
+     "score_lead_black": -3.267
+    },
+    "G2": {
+     "score_loss": 7.682,
+     "score_lead_black": -3.732
+    },
+    "H2": {
+     "score_loss": 8.199,
+     "score_lead_black": -4.25
+    },
+    "J2": {
+     "score_loss": 10.286,
+     "score_lead_black": -6.337
+    },
+    "A1": {
+     "score_loss": 10.974,
+     "score_lead_black": -7.025
+    },
+    "B1": {
+     "score_loss": 9.932,
+     "score_lead_black": -5.983
+    },
+    "C1": {
+     "score_loss": 8.563,
+     "score_lead_black": -4.614
+    },
+    "D1": {
+     "score_loss": 8.441,
+     "score_lead_black": -4.491
+    },
+    "E1": {
+     "score_loss": 8.413,
+     "score_lead_black": -4.464
+    },
+    "F1": {
+     "score_loss": 8.655,
+     "score_lead_black": -4.706
+    },
+    "G1": {
+     "score_loss": 9.1,
+     "score_lead_black": -5.151
+    },
+    "H1": {
+     "score_loss": 10.117,
+     "score_lead_black": -6.167
+    },
+    "J1": {
+     "score_loss": 10.948,
+     "score_lead_black": -6.999
+    }
+   },
+   "sgf_sha256": "605839736ec9343350dbef36d4a98d78da83d7bdf7c512a4debba1be96c9c14c"
+  },
+  "problem_12.sgf": {
+   "board_size": 9,
+   "to_play": "W",
+   "best_move": "E8",
+   "root_score_lead_black": -1.679,
+   "root_winrate_black": 0.0719,
+   "engine_top_moves": [
+    "E8",
+    "F7",
+    "E7",
+    "F8",
+    "G7"
+   ],
+   "moves": {
+    "A9": {
+     "score_loss": 14.409,
+     "score_lead_black": 12.463
+    },
+    "B9": {
+     "score_loss": 10.629,
+     "score_lead_black": 8.683
+    },
+    "C9": {
+     "score_loss": 8.888,
+     "score_lead_black": 6.942
+    },
+    "D9": {
+     "score_loss": 8.129,
+     "score_lead_black": 6.183
+    },
+    "E9": {
+     "score_loss": 7.005,
+     "score_lead_black": 5.058
+    },
+    "F9": {
+     "score_loss": 10.123,
+     "score_lead_black": 8.177
+    },
+    "G9": {
+     "score_loss": 9.058,
+     "score_lead_black": 7.111
+    },
+    "H9": {
+     "score_loss": 9.949,
+     "score_lead_black": 8.002
+    },
+    "J9": {
+     "score_loss": 14.565,
+     "score_lead_black": 12.619
+    },
+    "A8": {
+     "score_loss": 11.186,
+     "score_lead_black": 9.24
+    },
+    "B8": {
+     "score_loss": 8.73,
+     "score_lead_black": 6.783
+    },
+    "C8": {
+     "score_loss": 5.988,
+     "score_lead_black": 4.042
+    },
+    "D8": {
+     "score_loss": 1.669,
+     "score_lead_black": -0.278
+    },
+    "E8": {
+     "score_loss": 0.0,
+     "score_lead_black": -1.947
+    },
+    "F8": {
+     "score_loss": 0.06,
+     "score_lead_black": -1.886
+    },
+    "G8": {
+     "score_loss": 9.239,
+     "score_lead_black": 7.292
+    },
+    "H8": {
+     "score_loss": 7.868,
+     "score_lead_black": 5.921
+    },
+    "J8": {
+     "score_loss": 10.399,
+     "score_lead_black": 8.452
+    },
+    "A7": {
+     "score_loss": 11.386,
+     "score_lead_black": 9.439
+    },
+    "B7": {
+     "score_loss": 8.707,
+     "score_lead_black": 6.761
+    },
+    "C7": {
+     "score_loss": 6.376,
+     "score_lead_black": 4.429
+    },
+    "D7": {
+     "score_loss": 4.218,
+     "score_lead_black": 2.271
+    },
+    "E7": {
+     "score_loss": 1.172,
+     "score_lead_black": -0.774
+    },
+    "F7": {
+     "score_loss": 0.0,
+     "score_lead_black": -2.996
+    },
+    "G7": {
+     "score_loss": 1.578,
+     "score_lead_black": -0.369
+    },
+    "H7": {
+     "score_loss": 4.927,
+     "score_lead_black": 2.98
+    },
+    "J7": {
+     "score_loss": 11.181,
+     "score_lead_black": 9.234
+    },
+    "A6": {
+     "score_loss": 11.966,
+     "score_lead_black": 10.019
+    },
+    "B6": {
+     "score_loss": 10.495,
+     "score_lead_black": 8.549
+    },
+    "C6": {
+     "score_loss": 7.911,
+     "score_lead_black": 5.964
+    },
+    "D6": {
+     "score_loss": 5.089,
+     "score_lead_black": 3.142
+    },
+    "E6": {
+     "score_loss": 3.247,
+     "score_lead_black": 1.301
+    },
+    "F6": {
+     "score_loss": 2.349,
+     "score_lead_black": 0.403
+    },
+    "H6": {
+     "score_loss": 4.515,
+     "score_lead_black": 2.569
+    },
+    "J6": {
+     "score_loss": 10.562,
+     "score_lead_black": 8.616
+    },
+    "A5": {
+     "score_loss": 13.117,
+     "score_lead_black": 11.17
+    },
+    "C5": {
+     "score_loss": 11.615,
+     "score_lead_black": 9.669
+    },
+    "D5": {
+     "score_loss": 7.423,
+     "score_lead_black": 5.476
+    },
+    "F5": {
+     "score_loss": 5.75,
+     "score_lead_black": 3.804
+    },
+    "G5": {
+     "score_loss": 4.383,
+     "score_lead_black": 2.436
+    },
+    "H5": {
+     "score_loss": 4.396,
+     "score_lead_black": 2.449
+    },
+    "J5": {
+     "score_loss": 9.833,
+     "score_lead_black": 7.887
+    },
+    "A4": {
+     "score_loss": 13.751,
+     "score_lead_black": 11.805
+    },
+    "B4": {
+     "score_loss": 14.24,
+     "score_lead_black": 12.293
+    },
+    "D4": {
+     "score_loss": 8.565,
+     "score_lead_black": 6.619
+    },
+    "E4": {
+     "score_loss": 6.523,
+     "score_lead_black": 4.576
+    },
+    "F4": {
+     "score_loss": 6.468,
+     "score_lead_black": 4.522
+    },
+    "G4": {
+     "score_loss": 4.859,
+     "score_lead_black": 2.913
+    },
+    "H4": {
+     "score_loss": 4.264,
+     "score_lead_black": 2.317
+    },
+    "J4": {
+     "score_loss": 10.229,
+     "score_lead_black": 8.283
+    },
+    "A3": {
+     "score_loss": 13.872,
+     "score_lead_black": 11.925
+    },
+    "B3": {
+     "score_loss": 12.948,
+     "score_lead_black": 11.002
+    },
+    "G3": {
+     "score_loss": 5.333,
+     "score_lead_black": 3.386
+    },
+    "H3": {
+     "score_loss": 4.851,
+     "score_lead_black": 2.904
+    },
+    "J3": {
+     "score_loss": 12.248,
+     "score_lead_black": 10.301
+    },
+    "A2": {
+     "score_loss": 13.431,
+     "score_lead_black": 11.484
+    },
+    "B2": {
+     "score_loss": 9.642,
+     "score_lead_black": 7.695
+    },
+    "C2": {
+     "score_loss": 9.406,
+     "score_lead_black": 7.46
+    },
+    "E2": {
+     "score_loss": 3.978,
+     "score_lead_black": 2.032
+    },
+    "F2": {
+     "score_loss": 6.535,
+     "score_lead_black": 4.588
+    },
+    "G2": {
+     "score_loss": 4.577,
+     "score_lead_black": 2.63
+    },
+    "H2": {
+     "score_loss": 7.472,
+     "score_lead_black": 5.526
+    },
+    "J2": {
+     "score_loss": 8.631,
+     "score_lead_black": 6.684
+    },
+    "A1": {
+     "score_loss": 14.703,
+     "score_lead_black": 12.756
+    },
+    "B1": {
+     "score_loss": 12.377,
+     "score_lead_black": 10.43
+    },
+    "C1": {
+     "score_loss": 10.185,
+     "score_lead_black": 8.238
+    },
+    "D1": {
+     "score_loss": 8.894,
+     "score_lead_black": 6.948
+    },
+    "E1": {
+     "score_loss": 7.587,
+     "score_lead_black": 5.64
+    },
+    "F1": {
+     "score_loss": 7.942,
+     "score_lead_black": 5.996
+    },
+    "G1": {
+     "score_loss": 8.39,
+     "score_lead_black": 6.443
+    },
+    "H1": {
+     "score_loss": 9.631,
+     "score_lead_black": 7.685
+    },
+    "J1": {
+     "score_loss": 14.987,
+     "score_lead_black": 13.04
+    }
+   },
+   "sgf_sha256": "98268ec3402533f876f5a941e19a0add3735789d76e5babd3f7ffa96b7203563"
+  }
+ }
+}

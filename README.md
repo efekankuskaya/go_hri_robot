@@ -1,7 +1,14 @@
 # go_hri_robot: virtual robot avatar for the Go HRI study
 
-Robot side of the AID 466 project *"How Nonverbal Robot Gestures Shape
-Human–Robot Relationships in a Go Game"*. Implements `ROBOT_AVATAR_SPEC.md`.
+Code of the AID 466 project *"How Nonverbal Robot Gestures Shape
+Human–Robot Relationships in a Go Game"*.
+
+| Part | Folder | Author |
+|---|---|---|
+| Robot avatar (URDF), gestures, ROS 2 `gesture_node` (this README) | repository root | Efekan Kuşkaya |
+| Go board application, KataGo analysis, logging, statistical analysis | `go_hri_board/` (see its README) | Doğan Ergezen |
+
+The robot package implements `ROBOT_AVATAR_SPEC.md`.
 
 * **Avatar:** `urdf/avatar.urdf`, a simple robot made only of URDF primitives
   (boxes, cylinders, spheres): torso, neck, head with eyes, right arm, and a hand
@@ -35,7 +42,7 @@ Do not use a conda Python (`conda deactivate`).
 
 ```bash
 mkdir -p ~/ros2_ws/src
-cp -r go_hri_robot ~/ros2_ws/src/
+cp -r go_hri_robot ~/ros2_ws/src/   # the whole repository folder; colcon ignores go_hri_board/
 cd ~/ros2_ws
 source /opt/ros/jazzy/setup.bash
 colcon build --symlink-install
@@ -79,7 +86,8 @@ cd go_hri_robot && python3 -m pytest test/
 ## Integration with the board
 
 Terminal 1: `ros2 launch go_hri_robot avatar.launch.py`.
-Terminal 2: `cd GO_HRI && python3 main.py --participant TEST_E1 --condition reactive --order A`
+Terminal 2: `cd go_hri_board && python3 main.py --participant TEST_E1 --condition reactive --order A --scale 0.8`
+(the study sessions used `--scale 0.8`, so that the board on the left and RViz on the right fit side by side)
 (see spec §7.1 for the log checks).
 
 ## Notes and decisions
